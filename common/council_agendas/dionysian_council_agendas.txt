@@ -33,7 +33,6 @@ dionysian_lift_residual_edicts = {
 				else_if = {
 					limit = { has_modifier = dionysian_edict_remain_on_captial_3 }
 					remove_modifier = dionysian_edict_remain_on_captial_3
-					
 				}
 			}
 			ruler = {

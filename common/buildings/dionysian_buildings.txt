@@ -57,9 +57,6 @@ building_dionysian_overlord_sanctum = {
 		}
 	}
 
-	triggered_desc = {
-		text = job_telepath_effect_desc
-	}
 }
 
 building_dionysian_mystic_palace = {

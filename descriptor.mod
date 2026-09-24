@@ -1,4 +1,4 @@
-version="2.61"
+version="2.62"
 tags={
 	"Events"
 	"Leaders"
@@ -6,5 +6,5 @@ tags={
 }
 name="Tyranny Origin"
 picture="thumbnail.png"
-supported_version="v4.2.4"
+supported_version="v4.3.5"
 remote_file_id="3138517233"

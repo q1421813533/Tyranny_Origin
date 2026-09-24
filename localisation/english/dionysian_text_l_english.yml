@@ -80,7 +80,7 @@
 
  dionysian_arcane_rise: "Ars Magica"
  dionysian_arcane_rise_desc: "Since the dawn of our civilization, we have been chasing mysteries and pursuing power. Magic is still calling our souls, and the cage-like reality will eventually become mere grains of sand in our hands."
- dionysian_arcane_rise_tooltip: "Every kind of §YMage Guild§!: §G+1§! related §YMage§! Job per 20 Pops\n\nAfter gaining §Y$tech_archaeostudies$§! Technology:\n  £minor_artifacts£ $MINOR_ARTIFACTS$ from £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+0.2§!\nAfter gaining §Y$tech_astral_harvesting$§! Technology:\n  £astral_threads£ $ASTRAL_THREADS$ from £job_dionysian_warlock£ $job_dionysian_warlock$: §G+0.2§!\nAfter gaining §Y$tech_mine_rare_crystals$§! Technology:\n  £rare_crystals£ $rare_crystals$ from £job_dionysian_alchemist£ $job_dionysian_alchemist$: §G+0.2§!\nAfter gaining §Y$tech_mine_volatile_motes$§! Technology:\n  £volatile_motes£ $volatile_motes$ from £job_dionysian_theurgist£ $job_dionysian_theurgist$: §G+0.2§!\nAfter gaining §Y$tech_mine_exotic_gases$§! Technology:\n  £exotic_gases£ $exotic_gases$ from £job_dionysian_shaman£ $job_dionysian_shaman$: §G+0.2§!\nAfter gaining §Y$tech_mine_dark_matter$§! Technology:\n  £sr_dark_matter£ $sr_dark_matter$ from £job_dionysian_arcanist£ $job_dionysian_arcanist$: §G+0.2§!"
+ dionysian_arcane_rise_tooltip: "Every kind of §YMagic Guild§!: §G+1§! related §YMage§! Job per 20 Pops\n\nAfter gaining §Y$tech_archaeostudies$§! Technology:\n  £minor_artifacts£ $MINOR_ARTIFACTS$ from £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+0.2§!\nAfter gaining §Y$tech_astral_harvesting$§! Technology:\n  £astral_threads£ $ASTRAL_THREADS$ from £job_dionysian_warlock£ $job_dionysian_warlock$: §G+0.2§!\nAfter gaining §Y$tech_mine_rare_crystals$§! Technology:\n  £rare_crystals£ $rare_crystals$ from £job_dionysian_alchemist£ $job_dionysian_alchemist$: §G+0.2§!\nAfter gaining §Y$tech_mine_volatile_motes$§! Technology:\n  £volatile_motes£ $volatile_motes$ from £job_dionysian_theurgist£ $job_dionysian_theurgist$: §G+0.2§!\nAfter gaining §Y$tech_mine_exotic_gases$§! Technology:\n  £exotic_gases£ $exotic_gases$ from £job_dionysian_shaman£ $job_dionysian_shaman$: §G+0.2§!\nAfter gaining §Y$tech_mine_dark_matter$§! Technology:\n  £sr_dark_matter£ $sr_dark_matter$ from £job_dionysian_arcanist£ $job_dionysian_arcanist$: §G+0.2§!"
 
  #Trait
  leader_trait_dionysian_overlord: "Overlord"
@@ -97,7 +97,7 @@
  councilor_dionysian_prime_minister_conditional_tooltip: "Leader has §Y$leader_trait_dionysian_prime_minister$§! Trait."
 
  trait_dionysian_gene: "Ascension Potential"
- trait_dionysian_gene_desc: "§LA very small number of individuals from this species can attain extraordinary psionic power. Godlike sorcerers occasionally rise from among the masses.§!\n"
+ trait_dionysian_gene_desc: "§LA very small number of individuals from this species can attain extraordinary psionic power. Godlike sorcerers occasionally rise among the masses.§!\n"
  trait_dionysian_gene_tooltip: "§GLeaders from this species may have additional traits and bonuses§!"
 
  trait_dionysian_beast: "Beastfolk"
@@ -135,7 +135,7 @@
  leader_trait_dionysian_archon_light: "Archon of Light"
  leader_trait_dionysian_archon_thunder: "Archon of Thunder"
  leader_trait_dionysian_archon_forge: "Archon of Forge"
- leader_trait_dionysian_archon_temptation: "Archon of Temptation"
+ leader_trait_dionysian_archon_temptation: "Archon of Illusion"
  leader_trait_dionysian_archon_order: "Archon of Order"
  leader_trait_dionysian_archon_hatred: "Archon of Hatred"
  leader_trait_dionysian_archon_insight: "Archon of Insight"
@@ -164,11 +164,11 @@
  leader_trait_dionysian_archon_slavery_desc: "The Archon of Slavery is the embodiment of ruthless governing, a sovereign before whom many kneel and obey."
  leader_trait_dionysian_archon_wisdom_desc: "This Archon seeks enlightenment in both the reality and the Shroud."
  leader_trait_dionysian_archon_frost_desc: "The Sigil of Frost pertains to the mystery of freezing and stasis. The Archon of Frost can preserve a body intact for centuries, or render a creature forever conscious yet forever immobilized."
- leader_trait_dionysian_archon_death_desc: "The Sigil of Death governs corpses and souls. The Archon of Death commands bleached skeletons and wandering spirits."
+ leader_trait_dionysian_archon_death_desc: "The Sigil of Death governs corpses and souls. The Archon of Death commands bleached skeletons and wandering ghosts."
  leader_trait_dionysian_archon_light_desc: "The Sigil of Light concerns illumination, virtue, and ideals. This art can guide one toward a grand fate."
  leader_trait_dionysian_archon_thunder_desc: "The Sigil of Lightning deals with electric force. The Archon of Thunder has the power to shake heaven."
  leader_trait_dionysian_archon_forge_desc: "The Archon of Forge once was a forger of artifacts and now is a creator of spacecrafts. The ever-expanding industrial complex of the Empire is nearly an extension of [This.GetHerHis] body."
- leader_trait_dionysian_archon_temptation_desc: "This Archon commands illusion. [This.GetSheHeCap] leads followers to taste joy and agony, unlocking doors to the unknown."
+ leader_trait_dionysian_archon_temptation_desc: "This Archon leads followers to taste joy and agony, unlocking doors to the unknown."
  leader_trait_dionysian_archon_order_desc: "The Archon of Order regulates the workings of the world. The spread of plant life, the routines of the masses, even the pace of the seasons, all are, to varying degrees, subject to [This.GetHerHis] influence."
  leader_trait_dionysian_archon_hatred_desc: "The Archon of Hatred governs hostility and conflict. [This.GetHerHisCap] arrival stirs the urge to fight. Cowards find courage, friends grow suspicious."
  leader_trait_dionysian_archon_insight_desc: "This Archon uncovers the past, revealing the truths of history and exploring lost civilizations."
@@ -195,8 +195,8 @@
  #Job
  job_dionysian_arcanist: "Arcanist"
  job_dionysian_arcanist_plural: "Arcanists"
- job_dionysian_arcanist_desc: "These elite Mages integrate the Sigils of Archons from past and present, upholding and advancing the arcane grandeur of our Empire."
- job_dionysian_arcanist_effect_desc: "£job_dionysian_arcanist£ $job_dionysian_arcanist_plural$ turn $r_consumer_goods$ into $r_research$, increase $r_research$ from Jobs\n£job_dionysian_arcanist£ $job_dionysian_arcanist_plural$ Jobs will increase with the level of £building£ §YCapital Building§!\n£job_dionysian_arcanist£ $job_dionysian_arcanist_plural$ produce extra $r_research$ if this Planet is governed by an £dionysian_leader_trait_small_icon£ §YArchon§!"
+ job_dionysian_arcanist_desc: "These elite mages integrate the Sigils of Archons from past and present, upholding and advancing the arcane grandeur of our Empire."
+ job_dionysian_arcanist_effect_desc: "£job_dionysian_arcanist£ $job_dionysian_arcanist_plural$ Jobs will increase with the level of £building£ §YCapital Building§!\n£job_dionysian_arcanist£ $job_dionysian_arcanist_plural$ produce extra $r_research$ if this Planet is governed by an £dionysian_leader_trait_small_icon£ §YArchon§!"
  mod_job_dionysian_arcanist_add: "$job_dionysian_arcanist$ Jobs"
  mod_job_dionysian_arcanist_per_pop: "§G+1§! $job_dionysian_arcanist$ Job per $VALUE$ Pops"
  mod_job_dionysian_arcanist_per_pop_short: "\n§G+1§! £mod_job_dionysian_arcanist_add£ per $VALUE$ £pop£"
@@ -659,7 +659,7 @@
  dionysian_base.15.stone: "§YThe ability to manipulate stones is truly straightforward and sturdy.§!"
  dionysian_base.15.stone.response: "Throughout history, Archons of Stone have been steadfast and strong, with few peers able to directly challenge us. Our apprentices are equally reliable. The Empire has seen Earthshakers who can shatter city walls and tear apart mountain ranges, and Stone Knights where each member is a stony giant. Moreover, our traditional image has never been dull. Two thousand years ago, the Archon Carin was always abnormal. He was a hermit in the mountains before he became famous, silently fighting for the [dionysian_empire.GetRulerTitle], only to betray [Root.Ruler.GetHerHim] on the verge of victory. He transformed into a towering titan rampaging everywhere and was buried by the Edict of Stone. Perhaps this was the ending he desired?"
  dionysian_base.15.fire: "§YThe Archon of Fire is like a popular title.§!"
- dionysian_base.15.fire.response: "The Sigil of Fire is ancient, extensively studied by various nations long before the Empire was born. It may be one of the earliest arcane spells or psychic abilities we mastered. However, Archons of Fire often have short lives because occasional geniuses rise among the many Mages. A typical example of this is Thousand Embers and Sun Queen. The place where the two had their decisive battle has a long river of magma that continues to this day. Such life-and-death duels are no longer tolerated, and the burning scar has become a tourist attraction."
+ dionysian_base.15.fire.response: "The Sigil of Fire is ancient, extensively studied by various nations long before the Empire was born. It may be one of the earliest arcane spells or psychic abilities we mastered. However, Archons of Fire often have short lives because occasional geniuses rise among the many mages. A typical example of this is Thousand Embers and Sun Queen. The place where the two had their decisive battle has a long river of magma that continues to this day. Such life-and-death duels are no longer tolerated, and the burning scar has become a tourist attraction."
  dionysian_base.15.wind: "§YWhat is the use of your power?§!"
  dionysian_base.15.wind.response: "I can transform into a tornado that touches the sky and walks the earth, disperse into gusts that caress everything in an instant, ride on clouds drifting everywhere... I can even do three things at same time, and perhaps in the future, I could blow planets out of orbit. But with the advancement of technology, magic does show signs of becoming a relic. We must pursue stronger power, or else we will eventually be scorned, overthrown, and forgotten by mortals."
  dionysian_base.15.entropy: "§YThe domain you control is Entropy?§!"
@@ -677,7 +677,7 @@
  dionysian_base.15.virus: "§YWhat kind of person would become the Archon of Virus?§!"
  dionysian_base.15.virus.response: "The Archons of Virus are generally varying degrees of antisocial deviants. Among us, the most infamous is Ter, the founder of the Plague Monastery, who conducted experiments on civilians with the [dionysian_empire.GetRulerTitle]'s tacit approval. He claimed that he did so to eradicate his moral and pursue a state of ruthless cruelty. He was defeated and killed in battle against the Archon of Fire, the Self-burning Saint, a lesson I have to learn from."
  dionysian_base.15.shadows: "§YShadow is the domain of assassins, right?§!"
- dionysian_base.15.shadows.response: "My predecessors have killed the most Archons and countless unnamed mortals. We rarely govern a province or lead an army in the light. Among the historical works written by the Sage Lantry, one Archon of Shadows, Bleden Mark, is widely known. He attempted to assassinate the [dionysian_empire.GetRulerTitle] but failed, instead pledging allegiance to [Root.Ruler.GetHerHim]. He possessed lethal skills and charming demeanor, garnering numerous admirers in later generations."
+ dionysian_base.15.shadows.response: "My predecessors have killed the most Archons and countless unnamed mortals. We rarely govern a province or lead an army in the light. Among the Chronicle written by a Sage named Lantry, one Archon of Shadows, Bleden Mark, is widely known. He attempted to assassinate the [dionysian_empire.GetRulerTitle] but failed, instead pledging allegiance to [Root.Ruler.GetHerHim]. He possessed lethal skills and charming demeanor, garnering numerous admirers in later generations."
  dionysian_base.15.slavery: "§YSlavery seems to be the domain of the [dionysian_empire.GetRulerTitle].§!"
  dionysian_base.15.slavery.response: "Calling the [dionysian_empire.GetRulerTitle] an Archon is like calling an Archon a mere mortal, which in the past would have cost one person's tongue. However, the [dionysian_empire.GetRulerTitle] indeed appears to be an Archon of Tyranny. I guess [Root.Ruler.GetSheHe] tolerates the existence of some evil Archons like me in the world, perhaps to divert the people's hatred. [Root.GetRulerName] attempts to portray [Root.Ruler.GetHerHim]self as someone who incarcerates and drives savage beasts. Without [Root.Ruler.GetHerHis] restraint, more ruthless sorcerers would mercilessly enslave sentient beings. Whether willingly or not, I must play the role of the antagonist."
  dionysian_base.15.wisdom: "§YThe Archon of Wisdom is likely a wise individual?§!"
@@ -692,7 +692,7 @@
  dionysian_base.15.thunder.response: "I can announce my name with booming thunder, much like the traditional Gods of Lightning. I can also linger within endless circuits, as the scientific revolution of the past few centuries has surrounded people with various types of machinery. In the modern era, many unprecedented Archons have emerged, such as Archon of Network and Archon of Games. My long-standing traditional skills have been updated accordingly, which is quite remarkable."
  dionysian_base.15.forge: "§YThe magic of forge must have a long history, right?§!"
  dionysian_base.15.forge.response: "Indeed, the Forge-Bounds have crafted weapons and armors for the Empire since long ago. These individuals used magical rituals to expand their senses, turning hammers and forges into additional limbs that they can control with ease. The Archons of Forge are of course more powerful than these followers; we can precisely control every detail of several factories, as if we have become Gestalt Consciousness. Historically, there were indeed three Archons who abandoned their physical bodies, transferring their consciousness to deep underground foundries to spend the rest of their lives there, where they could smelt extremely tough steel."
- dionysian_base.15.temptation: "§YWhat forms of temptation are there?§!"
+ dionysian_base.15.temptation: "§YHow many kinds of illusions have you weaved?§!"
  dionysian_base.15.temptation.response: "It's hard to sum up, really. It's better to ask how deep, complex, and dangerous the souls can be. Like the Archons of Temptation before me, I've been something of a seller of talents and bodies. Sometimes, I find the world intolerably mundane, while at other times, it seems filled with naive children begging for curious and whimsical gifts. I try to satisfy them because it's the power bestowed upon me, as if the devil are born to lead mortals astray."
  dionysian_base.15.order: "§YThe power of order undoubtedly contributes greatly to the Empire.§!"
  dionysian_base.15.order.response: "The Empire has spread across the continent around Year 400, and managing it properly has always been a challenge since ancient times. Many Archons were lords who indulged in pleasure within their territories, while my predecessors typically served as advisors to the [dionysian_empire.GetRulerTitle]. Common folk naturally believe: we are somewhat arrogant yet wise, using superhuman foresight and meticulous planning to achieve the happiness of the community. I can't say the reality matches this exactly, but I'll do my best to meet these expectations."
@@ -714,7 +714,7 @@
  dionysian_archon_become_negative_tooltip: "This Archon has a §Y50%§! chance of gaining a random §RNegative Trait§!"
 
  dionysian_archon.100.name: "Revealing Destiny"
- dionysian_archon.100.desc: "§Y[Root.GetName]§! prepares to perform a grand arcane ritual, by which the citizens of the empire will vaguely foresee their own fortunes, sensing how much happiness or suffering awaits them, and whether their desires and ideals can ever be fulfilled, as if reading the results of a medical examination. Such premonitions are not necessarily accurate, and Mages or Psychics may even overturn them entirely.\n\nOpponents worry about the social unrest this could bring. Since §Y[Root.GetName]§! can grant countless citizens an awakening to destiny, then why should [Root.GetSheHe] not also reveal the specific consequences of such an act?"
+ dionysian_archon.100.desc: "§Y[Root.GetName]§! prepares to perform a grand arcane ritual, by which the citizens of the empire will vaguely foresee their own fortunes, sensing how much happiness or suffering awaits them, and whether their desires and ideals can ever be fulfilled, as if reading the results of a medical examination. Such premonitions are not necessarily accurate, and mages or psychics may even overturn them entirely.\n\nOpponents worry about the social unrest this could bring. Since §Y[Root.GetName]§! can grant countless citizens an awakening to destiny, then why should [Root.GetSheHe] not also reveal the specific consequences of such an act?"
  dionysian_archon.100.a: "Eagerly anticipated"
  dionysian_archon.100.b: "Prohibit its enactment"
  dionysian_forsee_destiny_ritual: "Divinatory Ritual"
@@ -768,7 +768,7 @@
  dionysian_controlled_light_desc: "The light of this planet has been claimed by an Archon."
 
  dionysian_archon.2000.name: "Techno-Fairies"
- dionysian_archon.2000.desc: "When the scientific revolution shook the empire centuries ago, some unwilling-to-yield Mages and Archons insisted that many wondrous inventions were driven in secret by bound spirits rather than being products of mere mortals. Now the Archon of Thunder, §Y[Root.GetName]§!, can make such strange tales come true. [Root.GetHerHis] Sigil can temporarily seal the subject's soul within machines, supplying them with energy and increasing their efficiency. A new form of labor will arise from this: workers need only endure the mental strain of having their consciousness imprisoned within machines, though this may be no different from creating living batteries."
+ dionysian_archon.2000.desc: "When the scientific revolution shook the empire centuries ago, some unwilling-to-yield mages and Archons insisted that many wondrous inventions were driven in secret by bound spirits rather than being products of mere mortals. Now the Archon of Thunder, §Y[Root.GetName]§!, can make such strange tales come true. [Root.GetHerHis] Sigil can temporarily seal the subject's soul within machines, supplying them with energy and increasing their efficiency. A new form of labor will arise from this: workers need only endure the mental strain of having their consciousness imprisoned within machines, though this may be no different from creating living batteries."
  dionysian_archon.2000.a: "This will aid our evolution"
  dionysian_archon.2000.b: "Worth a try"
  dionysian_archon.2000.c: "A violation of morality"
@@ -1051,7 +1051,7 @@
  dionysian_empower_archons_desc: "The Archons are allowed to form their own legions, just like old times."
  dionysian_empower_psykers: "Unified Psi Corps"
  dionysian_empower_psykers_desc: "The nationwide unified Psi Corps have enhanced social cohesion."
- dionysian_empower_psykers_tooltip: "$MOD_EMPIRE_SIZE_POPS_MULT$: §G-10%§!\nArchon Upkeep: §G-100%§!\n"
+ dionysian_empower_psykers_tooltip: "$MOD_EMPIRE_SIZE_POPS_MULT$: §G-5%§!\nArchon Upkeep: §G-100%§!\n"
 
  dionysian_story.200.name: "Relocation of Capital"
  dionysian_story.200.desc: "Our homeworld nurtures species, carries the past, and silently watches [Root.Owner.Ruler.GetName] since ancient times, long plagued by [Root.Owner.Ruler.GetHerHis] Edicts. There have been many relocations of capital throughout history, and now it involves [Root.Owner.GetHomeWorldName] itself. We can encourage citizens to leave the scarred homeworld, or transform this planet into the cultural center of our Empire."
@@ -1213,6 +1213,8 @@
  MESSAGE_PSIONIC_AURA_dionysian_the_overlord_in_shroud: "$MESSAGE_PSIONIC_AURA_MAX_INTENSITY_TITLE$（$dionysian_the_overlord_in_shroud$）"
  MESSAGE_PSIONIC_AURA_MAX_INTENSITY_dionysian_the_overlord_in_shroud_DESC: "Our §Y$PSIONIC_AURA$§! in §H$SYSTEM$§! has reached maximum intensity and manifested a blessing from our Overlord.\n- Gain §Y10§! £menace£ Menace\n- $aura_intensity_lost_level_tt$" 
 
+ MESSAGE_AURA_MAX_INTENSITY_SETTING_dionysian_the_overlord_in_shroud: "$MESSAGE_PSIONIC_AURA_MAX_INTENSITY_TITLE$ (Overlord)"
+
  #Policies
 
  policy_dionysian_archon_logic: "Psionic Calculation"
@@ -1270,19 +1272,19 @@
 
  building_dionysian_academy_of_enchanters: "Academy of the Enchanters"
  building_dionysian_academy_of_enchanters_desc: "This Academy serves as a psychic nexus for the domains such as Destiny, Blessing, Oath, Curse and Time."
- building_dionysian_academy_of_enchanters_tooltip: "£physics_research£ £society_research£ £engineering_research£ Research Points per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+1§!\n£amenities£§ $MOD_PLANET_AMENITIES_MULT$ per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+400§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §R+3§!\n"
+ building_dionysian_academy_of_enchanters_tooltip: "£physics_research£ £society_research£ £engineering_research£ Research Points per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+0.25§!\n£amenities£§ $MOD_PLANET_AMENITIES_MULT$ per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §G+500§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_enchanter£ $job_dionysian_enchanter$: §R+3§!\n"
  building_dionysian_academy_of_warlocks: "Academy of the Warlocks"
  building_dionysian_academy_of_warlocks_desc: "This Academy serves as a psychic nexus for the domains such as Illusion, Dream, Distance and Teleportation."
- building_dionysian_academy_of_warlocks_tooltip: "£physics_research£ £society_research£ £engineering_research£ Research Points per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §G+1§!\n$unity_with_icon$ per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §G+1§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §R+3§!\n"
+ building_dionysian_academy_of_warlocks_tooltip: "£physics_research£ £society_research£ £engineering_research£ Research Points per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §G+0.25§!\n$unity_with_icon$ per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §G+0.5§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_warlock£ $job_dionysian_warlock$: §R+3§!\n"
  building_dionysian_academy_of_alchemists: "Academy of the Alchemists"
  building_dionysian_academy_of_alchemists_desc: "This Academy serves as a psychic nexus for the domains such as Wind, Stone, Water and Transformation."
- building_dionysian_academy_of_alchemists_tooltip: "$engineering_research_with_icon$ per $pop_group_unit$ £job_dionysian_alchemist£ $job_dionysian_alchemist$: §G+1§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_alchemist£ $job_dionysian_alchemist$: §R+1§!\n"
+ building_dionysian_academy_of_alchemists_tooltip: "$engineering_research_with_icon$ per $pop_group_unit$ £job_dionysian_alchemist£ $job_dionysian_alchemist$: §G+0.5§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_alchemist£ $job_dionysian_alchemist$: §R+1§!\n"
  building_dionysian_academy_of_theurgists: "Academy of the Theurgists"
  building_dionysian_academy_of_theurgists_desc: "This Academy serves as a psychic nexus for the domains such as Kinetics, Lightning, Fire, Radiation and Gravity."
- building_dionysian_academy_of_theurgists_tooltip: "$physics_research_with_icon$ per $pop_group_unit$ £job_dionysian_theurgist£ $job_dionysian_theurgist$: §G+2§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_theurgist£ $job_dionysian_theurgist$: §R+1§!\n"
+ building_dionysian_academy_of_theurgists_tooltip: "$physics_research_with_icon$ per $pop_group_unit$ £job_dionysian_theurgist£ $job_dionysian_theurgist$: §G+0.5§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_theurgist£ $job_dionysian_theurgist$: §R+1§!\n"
  building_dionysian_academy_of_shamans: "Academy of the Shamans"
  building_dionysian_academy_of_shamans_desc: "This Academy serves as a psychic nexus for the domains such as Flesh, Nature, Life and Virus."
- building_dionysian_academy_of_shamans_tooltip: "$society_research_with_icon$ per $pop_group_unit$ £job_dionysian_shaman£ $job_dionysian_shaman$: §G+2§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_shaman£ $job_dionysian_shaman$: §R+1§!\n"
+ building_dionysian_academy_of_shamans_tooltip: "$society_research_with_icon$ per $pop_group_unit$ £job_dionysian_shaman£ $job_dionysian_shaman$: §G+0.5§!\n$consumer_goods_with_icon$ Upkeep per $pop_group_unit$ £job_dionysian_shaman£ $job_dionysian_shaman$: §R+1§!\n"
 
  #Civic
 
@@ -1290,6 +1292,6 @@
  civic_dionysian_beast_tribe_desc: "This society has a second species that develops in synergy. They are strong, revering animalistic nature, and may be biological weapons created by mysterious precursors, who can change their forms according to the environment."
  civic_dionysian_beast_tribe_effects: "- Initial £pop£ §IPops§! with ['trait:trait_dionysian_beast'] and ['trait:trait_auto_hab_preference'] Traits: §G+400§!$NEW_LINE$- $HOMEWORLD$$TABBED_NEW_LINE$- ['concept_mining_district', £district£$district_mining_plural$]: §G+1§!$TABBED_NEW_LINE$- ['concept_farming_district', £district£$district_farming_plural$]: §G+1§!"
 
- civic_dionysian_mage_guild: "Mage Guild"
+ civic_dionysian_mage_guild: "Magic Guild"
  civic_dionysian_mage_guild_desc: "Magic lives. This society has Mages who study and invoke the Archons' Sigils, weilding supernatural powers without awakening to become Psychics."
- civic_dionysian_mage_guild_effects: "Can build £building£ §Y$building_dionysian_mystic_palace$§! buildings that add £job_dionysian_arcanist£ §Y$job_dionysian_arcanist$§! Jobs.\nCan build 5 kinds of £building£ §YMage Guild§! buildings that add 5 kinds of £job_dionysian_theurgist£ §YMage§! Jobs.\n£job_dionysian_arcanist£ §Y$job_dionysian_arcanist_plural$§! and £job_dionysian_theurgist£ §YMages§! produce $r_research$, while multiplying the production of certain Resources.\nAfter gaining §Y$tech_global_research_initiative$§! Technology, £building£ §YMage Guild§! can be upgraded.\nOptional Ascension Perk: ['concept_dionysian_arcane_rise']"
+ civic_dionysian_mage_guild_effects: "Can build £building£ §Y$building_dionysian_mystic_palace$§! buildings that add £job_dionysian_arcanist£ §Y$job_dionysian_arcanist$§! Jobs.\nCan build 5 kinds of £building£ §YMagic Guild§! buildings that add 5 kinds of £job_dionysian_theurgist£ §YMage§! Jobs.\n£job_dionysian_arcanist£ §Y$job_dionysian_arcanist_plural$§! and £job_dionysian_theurgist£ §YMages§! produce $r_research$, while multiplying the production of certain Resources.\nAfter gaining §Y$tech_global_research_initiative$§! Technology, £building£ §YMagic Guild§! can be upgraded.\nOptional Ascension Perk: ['concept_dionysian_arcane_rise']"

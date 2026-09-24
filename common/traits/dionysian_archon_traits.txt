@@ -138,10 +138,10 @@ leader_trait_dionysian_archon_destiny = {
 		pop_amenities_usage_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_destiny_per_pop = 0.05
+		job_dionysian_follower_archon_destiny_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_destiny_per_pop = 0.025
+		job_dionysian_follower_archon_destiny_per_pop = 0.005
 	}
 	councilor_modifier = {
 		planetary_ascension_effect_mult = 0.1
@@ -244,10 +244,10 @@ leader_trait_dionysian_archon_time = {
 		planet_jobs_produces_mult = 0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_time_per_pop = 0.05
+		job_dionysian_follower_archon_time_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_time_per_pop = 0.025
+		job_dionysian_follower_archon_time_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_physics_tech_research_speed = 0.2
@@ -346,10 +346,10 @@ leader_trait_dionysian_archon_sercets = {
 		species_empire_size_mult = -0.075
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_sercets_per_pop = 0.05
+		job_dionysian_follower_archon_sercets_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_sercets_per_pop = 0.025
+		job_dionysian_follower_archon_sercets_per_pop = 0.005
 	}
 	councilor_modifier = {
 		intel_decryption_add = 1
@@ -464,10 +464,10 @@ leader_trait_dionysian_archon_stone = {
 		planet_building_build_speed_mult = 0.25
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_stone_per_pop = 0.05
+		job_dionysian_follower_archon_stone_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_stone_per_pop = 0.025
+		job_dionysian_follower_archon_stone_per_pop = 0.005
 	}
 	councilor_modifier = {
 		planet_structures_cost_mult = -0.1
@@ -579,14 +579,14 @@ leader_trait_dionysian_archon_fire = {
 		planet_jobs_consumer_goods_upkeep_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_fire_per_pop = 0.05
+		job_dionysian_follower_archon_fire_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_fire_per_pop = 0.025
+		job_dionysian_follower_archon_fire_per_pop = 0.005
 	}
 	councilor_modifier = {
-		army_starting_experience_add = 200
-		armies_upkeep_mult = -0.2
+		pc_volcanic_habitability = 0.2
+		army_starting_experience_add = 500
 	}
 
 	leader_class = { commander scientist official }
@@ -694,14 +694,14 @@ leader_trait_dionysian_archon_wind = {
 		pop_housing_usage_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_wind_per_pop = 0.05
+		job_dionysian_follower_archon_wind_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_wind_per_pop = 0.025
+		job_dionysian_follower_archon_wind_per_pop = 0.005
 	}
 	councilor_modifier = {
 		terraforming_cost_mult = -0.1
-		terraform_speed_mult = 0.2
+		terraform_speed_mult = 0.25
 	}
 
 	leader_class = { commander scientist official }
@@ -809,10 +809,10 @@ leader_trait_dionysian_archon_entropy = {
 		planet_jobs_upkeep_mult = -0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_entropy_per_pop = 0.05
+		job_dionysian_follower_archon_entropy_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_entropy_per_pop = 0.025
+		job_dionysian_follower_archon_entropy_per_pop = 0.005
 	}
 	councilor_modifier = {
 		empire_size_penalty_mult = -0.05
@@ -918,10 +918,10 @@ leader_trait_dionysian_archon_dream = {
 		planet_hyperlane_range_add = 1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_dream_per_pop = 0.05
+		job_dionysian_follower_archon_dream_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_dream_per_pop = 0.025
+		job_dionysian_follower_archon_dream_per_pop = 0.005
 	}
 	councilor_modifier = {
 		pop_happiness = 0.05
@@ -1036,13 +1036,13 @@ leader_trait_dionysian_archon_war = {
 		planet_orbital_bombardment_damage = -0.25
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_war_per_pop = 0.05
+		job_dionysian_follower_archon_war_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_war_per_pop = 0.025
+		job_dionysian_follower_archon_war_per_pop = 0.005
 	}
 	councilor_modifier = {
-		planet_soldiers_unity_produces_add = 1
+		planet_soldiers_unity_produces_add = 0.5
 		category_military_theory_research_speed_mult = 0.2
 	}
 
@@ -1153,13 +1153,13 @@ leader_trait_dionysian_archon_justice = {
 		empire_size_districts_mult = -0.25
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_justice_per_pop = 0.05
+		job_dionysian_follower_archon_justice_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_justice_per_pop = 0.025
+		job_dionysian_follower_archon_justice_per_pop = 0.005
 	}
 	councilor_modifier = {
-		planet_enforcers_unity_produces_add = 3
+		planet_enforcers_unity_produces_add = 2
 	}
 
 	leader_class = { commander scientist official }
@@ -1267,10 +1267,10 @@ leader_trait_dionysian_archon_rebirth = {
 		logistic_growth_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_rebirth_per_pop = 0.05
+		job_dionysian_follower_archon_rebirth_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_rebirth_per_pop = 0.025
+		job_dionysian_follower_archon_rebirth_per_pop = 0.005
 	}
 	councilor_modifier = {
 		space_fauna_monthly_increased_breeding_chance_add = 1
@@ -1384,14 +1384,14 @@ leader_trait_dionysian_archon_song = {
 		planet_jobs_unity_produces_mult = 0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_song_per_pop = 0.05
+		job_dionysian_follower_archon_song_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_song_per_pop = 0.025
+		job_dionysian_follower_archon_song_per_pop = 0.005
 	}
 	councilor_modifier = {	
 		empire_size_pops_mult = -0.05
-		planet_civilians_unity_produces_add = 0.5
+		planet_civilians_unity_produces_add = 0.25
 	}
 
 	leader_class = { commander scientist official }
@@ -1502,10 +1502,10 @@ leader_trait_dionysian_archon_virus = {
 		pop_amenities_usage_organic_mult = -0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_virus_per_pop = 0.05
+		job_dionysian_follower_archon_virus_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_virus_per_pop = 0.025
+		job_dionysian_follower_archon_virus_per_pop = 0.005
 	}
 	councilor_modifier = {
 		habitability_floor_add = 0.3
@@ -1605,10 +1605,10 @@ leader_trait_dionysian_archon_shadows = {
 		pop_amenities_usage_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_shadows_per_pop = 0.05
+		job_dionysian_follower_archon_shadows_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_shadows_per_pop = 0.025
+		job_dionysian_follower_archon_shadows_per_pop = 0.005
 	}
 	councilor_modifier = {
 		spy_network_daily_value_mult = 0.5
@@ -1722,10 +1722,10 @@ leader_trait_dionysian_archon_slavery = {
 		planet_jobs_worker_produces_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_slavery_per_pop = 0.05
+		job_dionysian_follower_archon_slavery_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_slavery_per_pop = 0.025
+		job_dionysian_follower_archon_slavery_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_councilor_influence_produces_add = 0.5
@@ -1840,10 +1840,10 @@ leader_trait_dionysian_archon_wisdom = {
 		planet_researchers_upkeep_mult = -0.10
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_wisdom_per_pop = 0.05
+		job_dionysian_follower_archon_wisdom_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_wisdom_per_pop = 0.025
+		job_dionysian_follower_archon_wisdom_per_pop = 0.005
 	}
 	councilor_modifier = {
 		all_technology_research_speed = 0.05
@@ -1956,10 +1956,10 @@ leader_trait_dionysian_archon_frost = {
 		pop_amenities_usage_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_frost_per_pop = 0.05
+		job_dionysian_follower_archon_frost_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_frost_per_pop = 0.025
+		job_dionysian_follower_archon_frost_per_pop = 0.005
 	}
 	councilor_modifier = {
 		planet_amenities_mult = 0.1
@@ -2073,10 +2073,10 @@ leader_trait_dionysian_archon_death = {
 		planet_jobs_upkeep_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_death_per_pop = 0.05
+		job_dionysian_follower_archon_death_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_death_per_pop = 0.025
+		job_dionysian_follower_archon_death_per_pop = 0.005
 	}
 	councilor_modifier = {
 		planet_pops_organics_upkeep_mult = -0.1
@@ -2191,10 +2191,10 @@ leader_trait_dionysian_archon_light = {
 		planet_jobs_unity_produces_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_light_per_pop = 0.05
+		job_dionysian_follower_archon_light_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_light_per_pop = 0.025
+		job_dionysian_follower_archon_light_per_pop = 0.005
 	}
 	councilor_modifier = {
 		pop_environment_tolerance = 0.10
@@ -2283,14 +2283,14 @@ leader_trait_dionysian_archon_thunder = {
 			leader_class = scientist
 		}
 		planet_jobs_physics_research_produces_mult = 0.1
-		planet_technician_physics_research_produces_add = 1
+		planet_technician_physics_research_produces_add = 0.5
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = scientist
 		}
 		planet_jobs_physics_research_produces_mult = 0.05
-		planet_technician_physics_research_produces_add = 0.5
+		planet_technician_physics_research_produces_add = 0.25
 	}
 	triggered_planet_modifier = {
 		potential = {
@@ -2309,14 +2309,14 @@ leader_trait_dionysian_archon_thunder = {
 		planet_structures_energy_upkeep_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_thunder_per_pop = 0.05
+		job_dionysian_follower_archon_thunder_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_thunder_per_pop = 0.025
+		job_dionysian_follower_archon_thunder_per_pop = 0.005
 	}
 	councilor_modifier = {
-		ships_upkeep_mult = -0.10
-		planet_storm_devastation_mult = -0.2
+		ships_upkeep_mult = -0.05
+		planet_storm_devastation_mult = -0.25
 	}
 
 	leader_class = { commander scientist official }
@@ -2402,14 +2402,14 @@ leader_trait_dionysian_archon_forge = {
 			leader_class = scientist
 		}
 		planet_jobs_engineering_research_produces_mult = 0.1
-		planet_metallurgists_engineering_research_produces_add = 1
+		planet_metallurgists_engineering_research_produces_add = 0.5
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = scientist
 		}
 		planet_jobs_engineering_research_produces_mult = 0.05
-		planet_metallurgists_engineering_research_produces_add = 0.5
+		planet_metallurgists_engineering_research_produces_add = 0.25
 	}
 	triggered_planet_modifier = {
 		potential = {
@@ -2426,10 +2426,10 @@ leader_trait_dionysian_archon_forge = {
 		planet_metallurgists_alloys_produces_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_forge_per_pop = 0.05
+		job_dionysian_follower_archon_forge_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_forge_per_pop = 0.025
+		job_dionysian_follower_archon_forge_per_pop = 0.005
 	}
 	councilor_modifier = {
 		megastructure_build_speed_mult = 0.25
@@ -2520,37 +2520,37 @@ leader_trait_dionysian_archon_temptation = {
 		potential = {
 			leader_class = scientist
 		}
-		planet_entertainers_society_research_produces_add = 2
+		planet_entertainers_society_research_produces_add = 1
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = scientist
 		}
-		planet_entertainers_society_research_produces_add = 1
+		planet_entertainers_society_research_produces_add = 0.5
 	}
 	triggered_planet_modifier = {
 		potential = {
 			leader_class = official
 		}
-		planet_entertainers_unity_produces_add = 1
+		planet_entertainers_unity_produces_add = 0.5
 		pop_job_amenities_mult = 0.2
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = official
 		}
-		planet_entertainers_unity_produces_add = 0.5
+		planet_entertainers_unity_produces_add = 0.25
 		pop_job_amenities_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_temptation_per_pop = 0.05
+		job_dionysian_follower_archon_temptation_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_temptation_per_pop = 0.025
+		job_dionysian_follower_archon_temptation_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_trust_growth = 0.2
-		resolutions_cost_mult = -0.1
+		refugee_attraction = 0.2
 	}
 
 	leader_class = { commander scientist official }
@@ -2661,13 +2661,13 @@ leader_trait_dionysian_archon_order = {
 		planet_decision_enact_speed_mult = 0.25
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_order_per_pop = 0.05
+		job_dionysian_follower_archon_order_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_order_per_pop = 0.025
+		job_dionysian_follower_archon_order_per_pop = 0.005
 	}
 	councilor_modifier = {
-		planet_bureaucrats_unity_produces_add = 0.5
+		planet_bureaucrats_unity_produces_add = 0.25
 		category_statecraft_research_speed_mult = 0.2
 	}
 
@@ -2776,10 +2776,10 @@ leader_trait_dionysian_archon_hatred = {
 		pop_amenities_usage_mult = -0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_hatred_per_pop = 0.05
+		job_dionysian_follower_archon_hatred_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_hatred_per_pop = 0.025
+		job_dionysian_follower_archon_hatred_per_pop = 0.005
 	}
 	councilor_modifier = {
 		damage_vs_rival_mult = 0.1
@@ -2880,10 +2880,10 @@ leader_trait_dionysian_archon_insight = {
 		pop_amenities_usage_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_insight_per_pop = 0.05
+		job_dionysian_follower_archon_insight_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_insight_per_pop = 0.025
+		job_dionysian_follower_archon_insight_per_pop = 0.005
 	}
 	councilor_modifier = {
 		ship_archaeological_site_excavation_speed_mult = 0.1
@@ -2995,10 +2995,10 @@ leader_trait_dionysian_archon_nature = {
 		planet_jobs_food_upkeep_mult = -0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_nature_per_pop = 0.05
+		job_dionysian_follower_archon_nature_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_nature_per_pop = 0.025
+		job_dionysian_follower_archon_nature_per_pop = 0.005
 	}
 	councilor_modifier = {
 		deposit_blockers_natural_unity_produces_add = 4
@@ -3086,33 +3086,33 @@ leader_trait_dionysian_archon_foison = {
 		potential = {
 			leader_class = scientist
 		}
-		planet_farmers_society_research_produces_add = 1
+		planet_farmers_society_research_produces_add = 0.5
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = scientist
 		}
-		planet_farmers_society_research_produces_add = 0.5
+		planet_farmers_society_research_produces_add = 0.25
 	}
 	triggered_planet_modifier = {
 		potential = {
 			leader_class = official
 		}
 		planet_farmers_food_produces_mult = 0.2
-		planet_farmers_consumer_goods_produces_add = 1
+		planet_farmers_consumer_goods_produces_add = 0.5
 	}
 	triggered_sector_modifier = {
 		potential = {
 			leader_class = official
 		}
 		planet_farmers_food_produces_mult = 0.1
-		planet_farmers_consumer_goods_produces_add = 0.5
+		planet_farmers_consumer_goods_produces_add = 0.25
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_foison_per_pop = 0.05
+		job_dionysian_follower_archon_foison_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_foison_per_pop = 0.025
+		job_dionysian_follower_archon_foison_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_food_produces_mult = 0.2
@@ -3224,10 +3224,10 @@ leader_trait_dionysian_archon_wealth = {
 		pop_trader_bonus_workforce_mult = 0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_wealth_per_pop = 0.05
+		job_dionysian_follower_archon_wealth_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_wealth_per_pop = 0.025
+		job_dionysian_follower_archon_wealth_per_pop = 0.005
 	}
 	councilor_modifier = {
 		commercial_pact_mult = 0.2
@@ -3340,10 +3340,10 @@ leader_trait_dionysian_archon_creation = {
 		planet_artisans_upkeep_mult = -0.05
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_creation_per_pop = 0.05
+		job_dionysian_follower_archon_creation_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_creation_per_pop = 0.025
+		job_dionysian_follower_archon_creation_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_consumer_goods_produces_mult = 0.1
@@ -3453,14 +3453,14 @@ leader_trait_dionysian_archon_rifts = {
 		planet_researchers_upkeep_mult = -0.1
 	}
 	planet_modifier = {
-		job_dionysian_follower_archon_rifts_per_pop = 0.05
+		job_dionysian_follower_archon_rifts_per_pop = 0.01
 	}
 	sector_modifier = {
-		job_dionysian_follower_archon_rifts_per_pop = 0.025
+		job_dionysian_follower_archon_rifts_per_pop = 0.005
 	}
 	councilor_modifier = {
 		country_astral_threads_produces_mult = 0.1
-		country_astral_rift_fail_mult = -0.2
+		country_astral_rift_speed_mult = 0.1
 	}
 
 	leader_class = { commander scientist official }

@@ -1309,8 +1309,7 @@ dionysian_nightfall_edict_destroy_star_system = {
 					}
 				}
 			}
-			remove_system_terraforming_candidates
-
+			remove_system_terraforming_candidates = yes
 		}
 
 	}

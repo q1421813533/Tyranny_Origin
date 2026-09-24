@@ -1,8 +1,9 @@
 dionysian_party_time = {
 	icon = GFX_dionysian_party_time
-	pop_cat_worker_political_power = 2
-	pop_cat_specialist_political_power = 2
 	pop_cat_ruler_political_power = 1
+	pop_cat_specialist_political_power = 2
+	pop_cat_worker_political_power = 2
+	pop_cat_civilian_political_power = 2
 }
 
 dionysian_advance_election_cooldown = {
@@ -85,7 +86,6 @@ dionysian_edict_remain_on_captial_2 = {
 dionysian_edict_remain_on_captial_3 = {
 	icon = "gfx/interface/icons/planet_modifiers/pm_unstable_tectonics.dds"
 	icon_frame = 3
-	
 	habitability_ceil_add = -0.1
 	planet_jobs_energy_produces_mult = 0.1
 }
@@ -102,13 +102,13 @@ dionysian_community_dip = {
 dionysian_empower_archons = {
 	icon = GFX_dionysian_empower_archon
 	
-	pop_telepath_bonus_workforce_mult = 0.25
+	pop_telepath_bonus_workforce_mult = 0.2
 }
 
 dionysian_empower_psykers = {
 	icon = GFX_dionysian_empower_psykers
 
-	empire_size_pops_mult = -0.1
+	empire_size_pops_mult = -0.05
 	custom_tooltip = dionysian_empower_psykers_tooltip
 }
 
@@ -136,43 +136,43 @@ dionysian_new_capital = {
 }
 
 dionysian_absorbed_souls_1 = {
-	ship_shield_add = 50000
-	ship_hull_add = 20000
-	ship_shield_regen_add_static = 50
-	ship_weapon_damage = 1
-	ship_fire_rate_mult = 0.8
+	ship_shield_add = 40000
+	ship_hull_add = 16000
+	ship_shield_regen_add_static = 40
+	ship_weapon_damage = 0.8
+	ship_fire_rate_mult = 0.6
 }
 
 dionysian_absorbed_souls_2 = {
-	ship_shield_add = 100000
-	ship_hull_add = 400000
-	ship_shield_regen_add_static = 100
-	ship_weapon_damage = 1.5
-	ship_fire_rate_mult = 1.2
+	ship_shield_add = 80000
+	ship_hull_add = 320000
+	ship_shield_regen_add_static = 80
+	ship_weapon_damage = 1.2
+	ship_fire_rate_mult = 1
 }
 
 dionysian_absorbed_souls_3 = {
-	ship_shield_add = 150000
-	ship_hull_add = 60000
-	ship_shield_regen_add_static = 150
+	ship_shield_add = 120000
+	ship_hull_add = 48000
+	ship_shield_regen_add_static = 120
+	ship_weapon_damage = 1.6
+	ship_fire_rate_mult = 1.2
+}
+
+dionysian_absorbed_souls_4 = {
+	ship_shield_add = 160000
+	ship_hull_add = 64000
+	ship_shield_regen_add_static = 160
 	ship_weapon_damage = 2
 	ship_fire_rate_mult = 1.6
 }
 
-dionysian_absorbed_souls_4 = {
+dionysian_absorbed_souls_5 = {
 	ship_shield_add = 200000
 	ship_hull_add = 80000
 	ship_shield_regen_add_static = 200
-	ship_weapon_damage = 2.5
+	ship_weapon_damage = 2.4
 	ship_fire_rate_mult = 2
-}
-
-dionysian_absorbed_souls_5 = {
-	ship_shield_add = 250000
-	ship_hull_add = 100000
-	ship_shield_regen_add_static = 250
-	ship_weapon_damage = 3
-	ship_fire_rate_mult = 2.4
 }
 
 dionysian_fallen_info_control = {
@@ -231,7 +231,7 @@ dionysian_edict_storm_in_star_system = {
 
 dionysian_forsee_destiny_ritual = {
 	icon = GFX_dionysian_forsee_destiny_ritual
-	country_society_research_produces_mult = 0.25
+	country_society_research_produces_mult = 0.1
 	planetary_ascension_cost_mult = -0.25
 	planet_crime_add = 20
 }
@@ -259,16 +259,15 @@ dionysian_living_city = {
 	icon = "gfx/interface/icons/planet_modifiers/pm_arcology_project.dds"
 	icon_frame = 1
 	planet_building_build_speed_mult = 0.5
-	planet_structures_upkeep_mult = -0.5
-	pop_housing_usage_mult = -0.20
+	planet_structures_upkeep_mult = -0.25
+	pop_housing_usage_mult = -0.25
 	empire_size_districts_mult = 0.5
 }
 
 dionysian_view_past = {
 	icon = GFX_dionysian_view_past
-	country_society_research_produces_mult = 0.1
-	species_leader_exp_gain = 0.2
-	councilor_skill_add = 2
+	country_society_research_produces_mult = 0.05
+	species_leader_exp_gain = 0.25
 }
 
 dionysian_mystic_rule = {
@@ -280,27 +279,27 @@ dionysian_mystic_rule = {
 
 dionysian_watch_history_1 = {
 	icon = GFX_dionysian_watch_history
-	country_society_research_produces_mult = 0.3
-	planet_amenities_mult = 0.2
-	planet_stability_add = -5
+	country_society_research_produces_mult = 0.30
+	planet_amenities_mult = 0.1
+	planet_stability_add = -8
 	intel_encryption_add = -1
 }
 
 dionysian_watch_history_2 = {
 	icon = GFX_dionysian_watch_history
-	country_society_research_produces_mult = 0.3
+	country_society_research_produces_mult = 0.15
 }
 
 dionysian_merge_animals_1 = {
 	icon = GFX_dionysian_merge_animals
-	category_biology_research_speed_mult = 0.3
+	category_biology_research_speed_mult = 0.2
 	modify_species_cost_mult = -0.2
 	planet_crime_add = 20
 }
 
 dionysian_merge_animals_2 = {
 	icon = GFX_dionysian_merge_animals
-	category_biology_research_speed_mult = 0.2
+	category_biology_research_speed_mult = 0.1
 	modify_species_cost_mult = -0.2
 }
 
@@ -317,7 +316,7 @@ dionysian_control_end = {
 dionysian_mental_revolution = {
 	icon = GFX_dionysian_mental_revolution
 	pop_citizen_happiness = 0.1
-	planet_pops_upkeep_mult = -0.2
+	planet_pops_upkeep_mult = -0.1
 	pop_government_ethic_attraction = -0.5
 }
 
@@ -330,8 +329,8 @@ dionysian_imperial_martyrs = {
 dionysian_efficient_machines = {
 	icon = GFX_dionysian_efficient_machines
 	planet_jobs_produces_mult = 0.1
-	planet_structures_energy_upkeep_mult = -0.1
-	planet_pops_energy_upkeep_mult = -0.2
+	planet_structures_energy_upkeep_mult = -0.25
+	planet_pops_energy_upkeep_mult = -0.25
 	pop_amenities_usage_add = 0.5
 }
 
@@ -339,7 +338,7 @@ dionysian_materialized_desire = {
 	icon = "gfx/interface/icons/planet_modifiers/pm_planet_energy_drink.dds"
 	icon_frame = 1
 	planet_resettlement_unemployed_destination_mult = 0.5
-	planet_pops_consumer_goods_upkeep_mult = -0.5
+	planet_pops_consumer_goods_upkeep_mult = -0.25
 	pop_amenities_usage_mult = -0.2
 }
 

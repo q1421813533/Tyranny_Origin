@@ -23,20 +23,20 @@ dionysian_arcanist = {
 	resources = {
 		category = planet_politicians
 		produces = {
-			physics_research = 4
-			engineering_research = 4
-			society_research = 4
+			physics_research = 2
+			engineering_research = 2
+			society_research = 2
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 3
 		}
 		produces = {
 			trigger = {
 				planet.leader = { has_leader_flag = dionysian_is_archon }
 			}
-			physics_research = 2
-			engineering_research = 2
-			society_research = 2
+			physics_research = 0.5
+			engineering_research = 0.5
+			society_research = 0.5
 		}
 		produces = {
 			trigger = {
@@ -45,7 +45,7 @@ dionysian_arcanist = {
 					has_technology = tech_mine_dark_matter
 				}
 			}
-			sr_dark_matter = 0.2
+			sr_dark_matter = 0.1
 		}
 	}
 
@@ -125,12 +125,12 @@ dionysian_enchanter = {
 	resources = {
 		category = planet_entertainers
 		produces = {
-			physics_research = 2
-			engineering_research = 2
-			society_research = 2
+			physics_research = 1
+			engineering_research = 1
+			society_research = 1
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 2
 		}
 		produces = {
 			trigger = {
@@ -145,9 +145,9 @@ dionysian_enchanter = {
 			trigger = {
 				planet = { has_building = building_dionysian_academy_of_enchanters }
 			}
-			physics_research = 1
-			engineering_research = 1
-			society_research = 1
+			physics_research = 0.25
+			engineering_research = 0.25
+			society_research = 0.25
 		}
 		upkeep = {
 			trigger = {
@@ -162,7 +162,7 @@ dionysian_enchanter = {
 		potential = {
 			NOT = { planet = { has_building = building_dionysian_academy_of_enchanters } }
 		}
-		planet_amenities_add = 800
+		planet_amenities_add = 1000
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
 
@@ -170,7 +170,7 @@ dionysian_enchanter = {
 		potential = {
 			planet = { has_building = building_dionysian_academy_of_enchanters }
 		}
-		planet_amenities_add = 1200
+		planet_amenities_add = 500
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
 
@@ -179,7 +179,7 @@ dionysian_enchanter = {
 			always = yes
 		}
 		pop_job_amenities_mult = 0.05
-		pop_happiness = 0.025
+		pop_happiness = 0.01
 	}
 
 
@@ -250,13 +250,13 @@ dionysian_warlock = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			physics_research = 2
-			engineering_research = 2
-			society_research = 2
-			unity = 2
+			physics_research = 1
+			engineering_research = 1
+			society_research = 1
+			unity = 1
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 2
 		}
 		produces = {
 			trigger = {
@@ -271,10 +271,10 @@ dionysian_warlock = {
 			trigger = {
 				planet = { has_building = building_dionysian_academy_of_warlocks }
 			}
-			physics_research = 1
-			engineering_research = 1
-			society_research = 1
-			unity = 1
+			physics_research = 0.25
+			engineering_research = 0.25
+			society_research = 0.25
+			unity = 0.5
 		}
 		upkeep = {
 			trigger = {
@@ -288,7 +288,7 @@ dionysian_warlock = {
 		potential = {
 			always = yes
 		}
-		planet_jobs_unity_produces_mult = 0.05
+		planet_jobs_unity_produces_mult = 0.025
 		pop_government_ethic_attraction = 0.10
 	}
 
@@ -361,11 +361,11 @@ dionysian_alchemist = {
 		category = planet_engineers
 		produces = {
 			physics_research = 1
-			engineering_research = 5
+			engineering_research = 2.5
 			society_research = 1
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 2
 		}
 		produces = {
 			trigger = {
@@ -380,7 +380,7 @@ dionysian_alchemist = {
 			trigger = {
 				planet = { has_building = building_dionysian_academy_of_alchemists }
 			}
-			engineering_research = 2
+			engineering_research = 0.5
 		}
 		upkeep = {
 			trigger = {
@@ -395,8 +395,8 @@ dionysian_alchemist = {
 			always = yes
 		}
 		planet_jobs_minerals_produces_mult = 0.05
-		planet_jobs_consumer_goods_produces_mult = 0.05
-		planet_jobs_trade_produces_mult = 0.05
+		planet_jobs_consumer_goods_produces_mult = 0.025
+		planet_jobs_trade_produces_mult = 0.025
 	}
 
 	weight = {
@@ -465,12 +465,12 @@ dionysian_theurgist = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 5
+			physics_research = 2.5
 			engineering_research = 1
 			society_research = 1
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 2
 		}
 		produces = {
 			trigger = {
@@ -485,7 +485,7 @@ dionysian_theurgist = {
 			trigger = {
 				planet = { has_building = building_dionysian_academy_of_theurgists }
 			}
-			physics_research = 2
+			physics_research = 0.5
 		}
 		upkeep = {
 			trigger = {
@@ -500,8 +500,8 @@ dionysian_theurgist = {
 			always = yes
 		}
 		planet_jobs_energy_produces_mult = 0.05
-		planet_jobs_alloys_produces_mult = 0.05
-		planet_structures_upkeep_mult = -0.025
+		planet_jobs_alloys_produces_mult = 0.025
+		planet_buildings_energy_upkeep_mult = -0.025
 	}
 
 
@@ -572,10 +572,10 @@ dionysian_shaman = {
 		produces = {
 			physics_research = 1
 			engineering_research = 1
-			society_research = 5
+			society_research = 2.5
 		}
 		upkeep = {
-			consumer_goods = 2.5
+			consumer_goods = 2
 		}
 		produces = {
 			trigger = {
@@ -590,7 +590,7 @@ dionysian_shaman = {
 			trigger = {
 				planet = { has_building = building_dionysian_academy_of_shamans }
 			}
-			society_research = 2
+			society_research = 0.5
 		}
 		upkeep = {
 			trigger = {
@@ -604,7 +604,7 @@ dionysian_shaman = {
 		potential = {
 			always = yes
 		}
-		planet_jobs_food_produces_mult = 0.05
+		planet_jobs_food_produces_mult = 0.025
 		logistic_growth_mult = 0.025
 	}
 
@@ -672,10 +672,10 @@ dionysian_follower_archon_destiny = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 10
+			society_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -683,7 +683,7 @@ dionysian_follower_archon_destiny = {
 		potential = {
 			always = yes
 		}
-		pop_happiness = 0.05
+		pop_happiness = 0.15
 	}
 
 	weight = {
@@ -750,10 +750,10 @@ dionysian_follower_archon_time = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 10
+			physics_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -761,7 +761,7 @@ dionysian_follower_archon_time = {
 		potential = {
 			always = yes
 		}
-		planet_stability_add = 3
+		planet_stability_add = 10
 	}
 
 
@@ -829,15 +829,15 @@ dionysian_follower_archon_sercets = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 10
+			society_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
 	country_modifier = {
-		intel_encryption_add = 0.25
+		intel_encryption_add = 1
 	}
 
 	weight = {
@@ -904,11 +904,11 @@ dionysian_follower_archon_stone = {
 	resources = {
 		category = planet_engineers
 		produces = {
-			engineering_research = 8
-			rare_crystals = 1
+			engineering_research = 12
+			rare_crystals = 3
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -977,11 +977,11 @@ dionysian_follower_archon_fire = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 8
-			volatile_motes = 1
+			physics_research = 12
+			volatile_motes = 3
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1049,11 +1049,11 @@ dionysian_follower_archon_wind = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 8
-			exotic_gases = 1
+			society_research = 12
+			exotic_gases = 3
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1121,13 +1121,13 @@ dionysian_follower_archon_entropy = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 4
+			physics_research = 8
 			society_research = 2
 			engineering_research = 2
-			sr_dark_matter = 0.2
+			sr_dark_matter = 1
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1202,10 +1202,10 @@ dionysian_follower_archon_dream = {
 	resources = {
 		category = planet_entertainers
 		produces = {
-			unity = 6
+			unity = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1213,7 +1213,7 @@ dionysian_follower_archon_dream = {
 		potential = {
 			always = yes
 		}
-		pop_government_ethic_attraction = 0.30
+		pop_government_ethic_attraction = 1
 	}
 
 	weight = {
@@ -1280,10 +1280,10 @@ dionysian_follower_archon_war = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 3
+			unity = 5
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1291,12 +1291,12 @@ dionysian_follower_archon_war = {
 		potential = {
 			always = yes
 		}
-		planet_defense_armies_add = 4
-		pop_soldier_bonus_workforce_mult = 0.05
+		planet_defense_armies_add = 8
+		pop_soldier_bonus_workforce_mult = 0.20
 	}
 
 	country_modifier = {
-		country_naval_cap_add = 6
+		country_naval_cap_add = 40
 	}
 
 	weight = {
@@ -1363,10 +1363,10 @@ dionysian_follower_archon_justice = {
 	resources = {
 		category = planet_enforcers
 		produces = {
-			unity = 5
+			unity = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1374,8 +1374,8 @@ dionysian_follower_archon_justice = {
 		potential = {
 			always = yes
 		}
-		planet_stability_add = 2
-		planet_crime_add = -20
+		planet_stability_add = 8
+		planet_crime_add = -120
 	}
 
 	weight = {
@@ -1442,10 +1442,10 @@ dionysian_follower_archon_rebirth = {
 	resources = {
 		category = planet_doctors
 		produces = {
-			society_research = 8
+			society_research = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1453,7 +1453,7 @@ dionysian_follower_archon_rebirth = {
 		potential = {
 			always = yes
 		}
-		planet_amenities_add = 300
+		planet_amenities_add = 1000
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
 
@@ -1461,7 +1461,7 @@ dionysian_follower_archon_rebirth = {
 		potential = {
 			always = yes
 		}
-		logistic_growth_mult = 0.05
+		logistic_growth_mult = 0.15
 	}
 
 	weight = {
@@ -1528,10 +1528,10 @@ dionysian_follower_archon_song = {
 	resources = {
 		category = planet_entertainers
 		produces = {
-			unity = 5
+			unity = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1539,7 +1539,7 @@ dionysian_follower_archon_song = {
 		potential = {
 			always = yes
 		}
-		planet_amenities_add = 1800
+		planet_amenities_add = 3000
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
 
@@ -1607,10 +1607,10 @@ dionysian_follower_archon_virus = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 10
+			society_research = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1618,8 +1618,8 @@ dionysian_follower_archon_virus = {
 		potential = {
 			always = yes
 		}
-		planet_pops_organics_upkeep_mult = -0.05
-		pop_environment_tolerance = -0.02
+		planet_pops_organics_upkeep_mult = -0.25
+		pop_environment_tolerance = -0.15
 	}
 
 	weight = {
@@ -1687,10 +1687,10 @@ dionysian_follower_archon_shadows = {
 	resources = {
 		category = planet_enforcers
 		produces = {
-			physics_research = 5
+			physics_research = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1698,11 +1698,11 @@ dionysian_follower_archon_shadows = {
 		potential = {
 			always = yes
 		}
-		planet_crime_add = -40
+		planet_crime_add = -150
 	}
 
 	country_modifier = {
-		espionage_operation_cost_mult = -0.05
+		espionage_operation_cost_mult = -0.1
 	}
 
 	weight = {
@@ -1769,10 +1769,10 @@ dionysian_follower_archon_slavery = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 6
+			unity = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1780,7 +1780,7 @@ dionysian_follower_archon_slavery = {
 		potential = {
 			always = yes
 		}
-		pop_cat_slave_bonus_workforce_mult = 0.05
+		pop_cat_slave_bonus_workforce_mult = 0.20
 	}
 
 	weight = {
@@ -1847,12 +1847,12 @@ dionysian_follower_archon_wisdom = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			physics_research = 2
-			engineering_research = 2
-			society_research = 8
+			physics_research = 8
+			engineering_research = 8
+			society_research = 10
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1920,10 +1920,10 @@ dionysian_follower_archon_frost = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 10
+			physics_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -1931,7 +1931,7 @@ dionysian_follower_archon_frost = {
 		potential = {
 			always = yes
 		}
-		pop_housing_usage_mult = -0.05
+		pop_housing_usage_mult = -0.15
 	}
 
 	weight = {
@@ -1998,11 +1998,11 @@ dionysian_follower_archon_death = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 4
-			unity = 2
+			society_research = 10
+			unity = 4
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2010,8 +2010,8 @@ dionysian_follower_archon_death = {
 		potential = {
 			always = yes
 		}
-		planet_defense_armies_add = 2
-		pop_cat_worker_bonus_workforce_mult = 0.025
+		planet_defense_armies_add = 4
+		pop_cat_worker_bonus_workforce_mult = 0.10
 	}
 
 	weight = {
@@ -2078,10 +2078,10 @@ dionysian_follower_archon_light = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 6
+			unity = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2089,7 +2089,7 @@ dionysian_follower_archon_light = {
 		potential = {
 			always = yes
 		}
-		pop_amenities_usage_mult = -0.05
+		pop_amenities_usage_mult = -0.10
 	}
 
 	weight = {
@@ -2156,10 +2156,10 @@ dionysian_follower_archon_thunder = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 10
+			physics_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2167,7 +2167,7 @@ dionysian_follower_archon_thunder = {
 		potential = {
 			always = yes
 		}
-		pop_technician_bonus_workforce_mult = 0.05
+		pop_technician_bonus_workforce_mult = 0.20
 	}
 
 	weight = {
@@ -2232,11 +2232,11 @@ dionysian_follower_archon_forge = {
 	resources = {
 		category = planet_metallurgists
 		produces = {
-			alloys = 8
-			trade = 4
+			alloys = 16
+			trade = 8
 		}
 		upkeep = {
-			minerals = 6
+			minerals = 10
 		}
 	}
 
@@ -2304,10 +2304,10 @@ dionysian_follower_archon_temptation = {
 	resources = {
 		category = planet_entertainers
 		produces = {
-			society_research = 6
+			society_research = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2315,7 +2315,7 @@ dionysian_follower_archon_temptation = {
 		potential = {
 			NOT = { planet = { has_building = building_dionysian_academy_of_enchanters } }
 		}
-		planet_amenities_add = 1800
+		planet_amenities_add = 3000
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
 
@@ -2383,10 +2383,10 @@ dionysian_follower_archon_order = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 6
+			unity = 20
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2394,7 +2394,7 @@ dionysian_follower_archon_order = {
 		potential = {
 			always = yes
 		}
-		country_edict_fund_add = 4
+		country_edict_fund_add = 20
 		mult = value:job_total_output_modifier|JOB|bureaucrat|RESOURCE|unity|
 	}
 
@@ -2462,11 +2462,11 @@ dionysian_follower_archon_hatred = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 5
-			society_research = 4
+			unity = 16
+			society_research = 8
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2474,7 +2474,7 @@ dionysian_follower_archon_hatred = {
 		potential = {
 			always = yes
 		}
-		planet_crime_add = 5
+		planet_crime_add = 25
 	}
 
 	weight = {
@@ -2541,11 +2541,11 @@ dionysian_follower_archon_insight = {
 	resources = {
 		category = planet_biologists
 		produces = {
-			society_research = 8
-			minor_artifacts = 0.2
+			society_research = 15
+			minor_artifacts = 3
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2613,10 +2613,10 @@ dionysian_follower_archon_nature = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 6
+			unity = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2624,9 +2624,9 @@ dionysian_follower_archon_nature = {
 		potential = {
 			always = yes
 		}
-		planet_clear_blocker_time_mult = -0.1
-		terraform_speed_mult = 0.1
-	}
+		planet_clear_blocker_time_mult = -0.5
+		terraform_speed_mult = 1
+	}555555555555555555555555555555555】】】1
 
 	weight = {
 		weight = @ruler_job_weight
@@ -2673,7 +2673,7 @@ dionysian_follower_archon_foison = {
 	swappable_data = {
 		default = {
 			condition_string = SPECIALIST_JOB_TRIGGER
-			building_icon = building_farming_districts_4
+			building_icon = building_farm7ing_districts_4
 		}
 	}
 
@@ -2692,10 +2692,10 @@ dionysian_follower_archon_foison = {
 	resources = {
 		category = planet_bureaucrats
 		produces = {
-			unity = 5
+			unity = 12
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2703,7 +2703,7 @@ dionysian_follower_archon_foison = {
 		potential = {
 			always = yes
 		}
-		pop_farmer_bonus_workforce_mult = 0.1
+		pop_farmer_bonus_workforce_mult = 0.20
 	}
 
 	weight = {
@@ -2770,11 +2770,11 @@ dionysian_follower_archon_wealth = {
 	resources = {
 		category = planet_traders
 		produces = {
-			unity = 4
-			trade = 15
+			unity = 6
+			trade = 25
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
@@ -2842,11 +2842,11 @@ dionysian_follower_archon_creation = {
 	resources = {
 		category = planet_artisans
 		produces = {
-			consumer_goods = 10
-			trade = 4
+			consumer_goods = 20
+			trade = 8
 		}
 		upkeep = {
-			minerals = 6
+			minerals = 10
 		}
 	}
 	
@@ -2914,11 +2914,11 @@ dionysian_follower_archon_rifts = {
 	resources = {
 		category = planet_physicists
 		produces = {
-			physics_research = 8
-			astral_threads = 2
+			physics_research = 12
+			astral_threads = 3
 		}
 		upkeep = {
-			consumer_goods = 2
+			consumer_goods = 3
 		}
 	}
 
