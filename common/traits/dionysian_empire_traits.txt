@@ -136,7 +136,6 @@ leader_trait_dionysian_prime_minister = {
 		potential = {
 			has_paragon_dlc = yes
 		}
-		council_agenda_progress_speed = 0.2
 		leader_upkeep_empire_size_mult = -0.1
 	}
 

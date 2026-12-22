@@ -23,9 +23,9 @@ on_decade_pulse_country = {
 	}
 }
 
-empire_init_capital_planet = {
+empire_init_capital_colony = {
 	events = {
-		dionysian_base.31 
+		dionysian_base.31
 	}
 }
 

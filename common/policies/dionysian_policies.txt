@@ -102,10 +102,7 @@ dionysian_archon_asecend_trait = {
 		}
 
 		valid = {
-			OR = {
-				owner_main_species = { has_trait = trait_cybernetic } 
-				owner_main_species = { has_trait = trait_limited_cybernetic } 
-			}
+			owner_main_species = { has_trait = trait_cybernetic } 
 		}
 
 		on_enabled = {

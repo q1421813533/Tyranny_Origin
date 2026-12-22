@@ -86,8 +86,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/icons/dionysian_archon_forge.dds"
 	}
 	spriteType = {
-		name = "GFX_dionysian_archon_temptation"
-		texturefile = "gfx/interface/icons/dionysian_archon_temptation.dds"
+		name = "GFX_dionysian_archon_illusion"
+		texturefile = "gfx/interface/icons/dionysian_archon_illusion.dds"
 	}
 	spriteType = {
 		name = "GFX_dionysian_archon_order"
@@ -254,8 +254,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_text_job_dionysian_follower_archon_temptation"
-		texturefile = "gfx/interface/icons/jobs/job_dionysian_follower_archon_temptation.dds"
+		name = "GFX_text_job_dionysian_follower_archon_illusion"
+		texturefile = "gfx/interface/icons/jobs/job_dionysian_follower_archon_illusion.dds"
 	}
 
 	spriteType = {
@@ -334,10 +334,25 @@ spriteTypes = {
 		name = "GFX_dionysian_imperial_martyrs"
 		texturefile = "gfx/interface/icons/modifiers/mod_pop_war_happiness.dds"
 	}
-		spriteType = {
+	spriteType = {
 		name = "GFX_dionysian_efficient_machines"
 		texturefile = "gfx/interface/icons/modifiers/mod_energy_upkeep_mult.dds"
 	}
-
+	spriteType = {
+		name = "GFX_dionysian_mind_fire"
+		texturefile = "gfx/interface/icons/modifiers/mod_planet_max_districts_add.dds"
+	}
+	spriteType = {
+		name = "GFX_dionysian_symbol_tyranny"
+		texturefile = "gfx/interface/icons/modifiers/mod_planet_stability_mult.dds"
+	}
+	spriteType = {
+		name = "GFX_dionysian_ancient_wonder"
+		texturefile = "gfx/interface/icons/modifiers/mod_ship_anomaly_research_speed.dds"
+	}
+	spriteType = {
+		name = "GFX_dionysian_soul_recycle"
+		texturefile = "gfx/interface/icons/modifiers/mod_food_upkeep_mult.dds"
+	}
 }
 

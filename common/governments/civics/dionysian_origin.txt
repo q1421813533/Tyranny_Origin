@@ -6,7 +6,6 @@ dionysian_origin = {
 	picture = GFX_dionysian_origin_pic
 	max_once_global = yes
 	playable = {
-		host_has_dlc = "Utopia"
 		host_has_dlc = "Apocalypse"
 		host_has_dlc = "Ancient Relics Story Pack"
 		host_has_dlc = "Nemesis"

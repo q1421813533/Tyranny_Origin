@@ -13,7 +13,6 @@ building_dionysian_overlord_sanctum = {
 	}
 
 	potential = {
-		host_has_dlc = "Utopia"
 		exists = owner
 		owner = { 
 			has_origin = dionysian_origin

@@ -70,5 +70,5 @@ dionysian_has_edict_selected = {
 dionysian_is_available_colony_for_archon_event = {
 	is_colony = yes
 	has_upgraded_capital = yes
-	NOT = { has_planet_flag = dionysian_was_chosen_by_archons }
+	NOT = { has_carrier_flag = dionysian_was_chosen_by_archons }
 }

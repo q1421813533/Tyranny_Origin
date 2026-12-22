@@ -104,6 +104,22 @@ dionysian_int_leader = {
 		}
 	}
 
+	# Reaver trait
+	# Adds the Plunderer trait
+	if = {
+		limit = {
+			is_xenophile = no
+			is_pacifist = no
+			leader_class = commander
+			species = {
+				has_trait = trait_reavers
+			}
+		}
+		give_trait_no_notify_ignore_autocracy_restriction = {
+			TRAIT = leader_trait_plunderer
+		}
+	}
+
 	if = { 
 		limit = {  
 			has_trait = leader_trait_synthetic
@@ -725,7 +741,7 @@ dionysian_give_archon_trait_for_new_leader = {
 		0 = {
 			modifier = {
 				add = 1
-				NOT = { exists = event_target:dionysian_archon_temptation }
+				NOT = { exists = event_target:dionysian_archon_illusion }
 			}
 			modifier = {
 				factor = 2
@@ -735,8 +751,8 @@ dionysian_give_archon_trait_for_new_leader = {
 				factor = 3
 				leader_class = official
 			}
-			save_global_event_target_as = dionysian_archon_temptation
-			add_trait = { trait = leader_trait_dionysian_archon_temptation show_message = no }
+			save_global_event_target_as = dionysian_archon_illusion
+			add_trait = { trait = leader_trait_dionysian_archon_illusion show_message = no }
 			set_leader_flag = dionysian_is_archon
 		}
 		0 = {
@@ -1273,7 +1289,7 @@ dionysian_give_archon_trait_for_high_level_leader = {
 		0 = {
 			modifier = {
 				add = 1
-				NOT = { exists = event_target:dionysian_archon_temptation }
+				NOT = { exists = event_target:dionysian_archon_illusion }
 			}
 			modifier = {
 				factor = 2
@@ -1283,8 +1299,8 @@ dionysian_give_archon_trait_for_high_level_leader = {
 				factor = 3
 				leader_class = official
 			}
-			save_global_event_target_as = dionysian_archon_temptation
-			add_trait = { trait = leader_trait_dionysian_archon_temptation show_message = yes } 
+			save_global_event_target_as = dionysian_archon_illusion
+			add_trait = { trait = leader_trait_dionysian_archon_illusion show_message = yes } 
 			set_leader_flag = dionysian_is_archon
 		}
 		0 = {
@@ -1466,6 +1482,13 @@ dionysian_unlock_random_archon_event = {
 				exists = event_target:dionysian_archon_frost
 				NOT = { has_country_flag = dionysian_unlocked_archon_frost_event }
 				is_same_value = event_target:dionysian_archon_frost.owner
+				any_planet_within_border = {
+					is_planet_class = pc_frozen
+					OR = {
+						has_deposit = no
+						has_deposit_for = shipclass_research_station
+					}
+				}
 			}
 			set_country_flag = dionysian_unlocked_archon_frost_event
 		}
@@ -1568,6 +1591,51 @@ dionysian_unlock_random_archon_event = {
 			}
 			set_country_flag = dionysian_unlocked_archon_wealth_event
 		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_fire
+				NOT = { has_country_flag = dionysian_unlocked_archon_fire_event }
+				is_same_value = event_target:dionysian_archon_fire.owner
+			}
+			set_country_flag = dionysian_unlocked_archon_fire_event
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_wind
+				NOT = { has_country_flag = dionysian_unlocked_archon_wind_event }
+				is_same_value = event_target:dionysian_archon_wind.owner
+			}
+			set_country_flag = dionysian_unlocked_archon_wind_event
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_slavery
+				NOT = { has_country_flag = dionysian_unlocked_archon_slavery_event }
+				is_same_value = event_target:dionysian_archon_slavery.owner
+			}
+			set_country_flag = dionysian_unlocked_archon_slavery_event
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_temptation
+				NOT = { has_country_flag = dionysian_unlocked_archon_temptation_event }
+				is_same_value = event_target:dionysian_archon_temptation.owner
+			}
+			set_country_flag = dionysian_unlocked_archon_temptation_event
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_foison
+				NOT = { has_country_flag = dionysian_unlocked_archon_foison_event }
+				is_same_value = event_target:dionysian_archon_foison.owner
+			}
+			set_country_flag = dionysian_unlocked_archon_foison_event
+		}
 	}
 }
 
@@ -1591,6 +1659,7 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_dream_event
 				NOT = { has_country_flag = dionysian_triggered_archon_dream_event }
 				is_same_value = event_target:dionysian_archon_dream.owner
+				NOT = { has_ascension_perk = ap_synthetic_evolution }
 			}
 			event_target:dionysian_archon_dream = { leader_event = { id = dionysian_archon.800 } }
 		}
@@ -1601,6 +1670,7 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_wisdom_event
 				NOT = { has_country_flag = dionysian_triggered_archon_wisdom_event }
 				is_same_value = event_target:dionysian_archon_wisdom.owner
+				NOT = { has_ascension_perk = ap_synthetic_evolution }
 			}
 			event_target:dionysian_archon_wisdom = { leader_event = { id = dionysian_archon.1600 } }
 		}
@@ -1611,6 +1681,13 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_frost_event
 				NOT = { has_country_flag = dionysian_triggered_archon_frost_event }
 				is_same_value = event_target:dionysian_archon_frost.owner
+				any_planet_within_border = {
+					is_planet_class = pc_frozen
+					OR = {
+						has_deposit = no
+						has_deposit_for = shipclass_research_station
+					}
+				}
 			}
 			event_target:dionysian_archon_frost = { leader_event = { id = dionysian_archon.1700 } }
 		}
@@ -1621,6 +1698,11 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_creation_event
 				NOT = { has_country_flag = dionysian_triggered_archon_creation_event }
 				is_same_value = event_target:dionysian_archon_creation.owner
+				owner = {
+					any_owned_planet = {
+						dionysian_is_available_colony_for_archon_event = yes
+					}
+				}
 			}
 			event_target:dionysian_archon_creation = { leader_event = { id = dionysian_archon.2900 } }
 		}
@@ -1651,6 +1733,11 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_order_event
 				NOT = { has_country_flag = dionysian_triggered_archon_order_event }
 				is_same_value = event_target:dionysian_archon_order.owner
+				owner = {
+					any_owned_planet = {
+						dionysian_is_available_colony_for_archon_event = yes
+					}
+				}
 			}
 			event_target:dionysian_archon_order = { leader_event = { id = dionysian_archon.2300 } }
 		}
@@ -1691,6 +1778,11 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_light_event
 				NOT = { has_country_flag = dionysian_triggered_archon_light_event }
 				is_same_value = event_target:dionysian_archon_light.owner
+				owner = {
+					any_owned_planet = {
+						dionysian_is_available_colony_for_archon_event = yes
+					}
+				}
 			}
 			event_target:dionysian_archon_light = { leader_event = { id = dionysian_archon.1900 } }
 		}
@@ -1701,6 +1793,7 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_thunder_event
 				NOT = { has_country_flag = dionysian_triggered_archon_thunder_event }
 				is_same_value = event_target:dionysian_archon_thunder.owner
+				NOT = { owner_main_species = { has_trait = trait_robot_digital_1 } }
 			}
 			event_target:dionysian_archon_thunder = { leader_event = { id = dionysian_archon.2000 } }
 		}
@@ -1711,6 +1804,9 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_hatred_event
 				NOT = { has_country_flag = dionysian_triggered_archon_hatred_event }
 				is_same_value = event_target:dionysian_archon_hatred.owner
+				any_owned_planet = {
+					pop_amount > 500
+				}
 			}
 			event_target:dionysian_archon_hatred = { leader_event = { id = dionysian_archon.2400 } }
 		}
@@ -1721,8 +1817,66 @@ dionysian_trigger_random_archon_event = {
 				has_country_flag = dionysian_unlocked_archon_wealth_event
 				NOT = { has_country_flag = dionysian_triggered_archon_wealth_event }
 				is_same_value = event_target:dionysian_archon_wealth.owner
+				owner = {
+					any_owned_planet = {
+						dionysian_is_available_colony_for_archon_event = yes
+					}
+				}
 			}
 			event_target:dionysian_archon_wealth = { leader_event = { id = dionysian_archon.2800 } }
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_fire
+				has_country_flag = dionysian_unlocked_archon_fire_event
+				NOT = { has_country_flag = dionysian_triggered_archon_fire_event }
+				is_same_value = event_target:dionysian_archon_fire.owner
+				any_planet_within_border = { is_planet_class = pc_volcanic }
+			}
+			event_target:dionysian_archon_fire = { leader_event = { id = dionysian_archon.500 } }
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_wind
+				has_country_flag = dionysian_unlocked_archon_wind_event
+				NOT = { has_country_flag = dionysian_triggered_archon_wind_event }
+				is_same_value = event_target:dionysian_archon_wind.owner
+				NOT = { owner_main_species = { has_trait = trait_robot_digital_1 } }
+			}
+			event_target:dionysian_archon_wind = { leader_event = { id = dionysian_archon.600 } }
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_slavery
+				has_country_flag = dionysian_unlocked_archon_slavery_event
+				NOT = { has_country_flag = dionysian_triggered_archon_slavery_event }
+				is_same_value = event_target:dionysian_archon_slavery.owner
+			}
+			event_target:dionysian_archon_slavery = { leader_event = { id = dionysian_archon.1500 } }
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_temptation
+				has_country_flag = dionysian_unlocked_archon_temptation_event
+				NOT = { has_country_flag = dionysian_triggered_archon_temptation_event }
+				is_same_value = event_target:dionysian_archon_temptation.owner
+			}
+			event_target:dionysian_archon_temptation = { leader_event = { id = dionysian_archon.2200 } }
+		}
+		0 = {
+			modifier = {
+				add = 1
+				exists = event_target:dionysian_archon_foison
+				has_country_flag = dionysian_unlocked_archon_foison_event
+				NOT = { has_country_flag = dionysian_triggered_archon_foison_event }
+				is_same_value = event_target:dionysian_archon_foison.owner
+				NOT = { owner_main_species = { has_trait = trait_robot_digital_1 } }
+			}
+			event_target:dionysian_archon_foison = { leader_event = { id = dionysian_archon.2700 } }
 		}
 	}
 }

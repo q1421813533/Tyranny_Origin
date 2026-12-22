@@ -60,22 +60,16 @@ dionysian_arcanist = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
 			has_citizenship_rights = no
 			NOT = { has_trait = trait_mechanical }
 		}
-		modifier = {
-			factor = 2
-			has_living_standard = { type = living_standard_academic_privilege }
-		}
+		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -84,17 +78,8 @@ dionysian_arcanist = {
 		}
 	}
 
-	inline_script = "jobs/automodding_priority_research"
+	inline_script = "jobs/automodding_priority_charisma"
 
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 dionysian_enchanter = {
@@ -185,7 +170,6 @@ dionysian_enchanter = {
 
 	weight = {
 		weight = @high_prio_specialist_job_weight
-		mult = value:job_weights_modifier|JOB|entertainer|RESOURCE|unity|FACTOR|0.25|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.2
@@ -204,22 +188,21 @@ dionysian_enchanter = {
 			factor = 0.1
 			is_domestic_servant = yes
 		}
+
 		modifier = {
 			factor = 50
+		}
+
+		modifier = {
+			add = 500
+			colony? = {
+				has_modifier = artistic_boom
+			}
 		}
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
 
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = specialist
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 dionysian_warlock = {
@@ -292,9 +275,9 @@ dionysian_warlock = {
 		pop_government_ethic_attraction = 0.10
 	}
 
+
 	weight = {
 		weight = @specialist_job_weight
-		mult = value:job_weights_modifier|JOB|bureaucrat|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.2
@@ -303,8 +286,7 @@ dionysian_warlock = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_civic = civic_exalted_priesthood }
+			owner? = { has_civic = civic_exalted_priesthood }
 		}
 		modifier = {
 			factor = 0.1
@@ -318,16 +300,6 @@ dionysian_warlock = {
 	}
 
 	inline_script = "jobs/automodding_priority_unity"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = specialist
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 
@@ -399,9 +371,9 @@ dionysian_alchemist = {
 		planet_jobs_trade_produces_mult = 0.025
 	}
 
+
 	weight = {
 		weight = @specialist_job_weight
-		mult = value:job_weights_modifier|JOB|engineer|RESOURCE|engineering_research|
 		modifier = {
 			factor = 0.2
 			has_citizenship_rights = no
@@ -420,20 +392,13 @@ dionysian_alchemist = {
 			is_enslaved = yes
 			has_slavery_type = { type = slavery_indentured }
 		}
-
+		modifier = {
+			factor = 5
+			has_trait = trait_cyborg_creed_of_research
+		}
 	}
 
 	inline_script = "jobs/automodding_priority_research"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = specialist
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 dionysian_theurgist = {
@@ -504,10 +469,8 @@ dionysian_theurgist = {
 		planet_buildings_energy_upkeep_mult = -0.025
 	}
 
-
 	weight = {
 		weight = @specialist_job_weight
-		mult = value:job_weights_modifier|JOB|physicist|RESOURCE|physics_research|
 		modifier = {
 			factor = 0.2
 			has_citizenship_rights = no
@@ -526,20 +489,14 @@ dionysian_theurgist = {
 			is_enslaved = yes
 			has_slavery_type = { type = slavery_indentured }
 		}
-
+		modifier = {
+			factor = 5
+			has_trait = trait_cyborg_creed_of_research
+		}
 	}
 
 	inline_script = "jobs/automodding_priority_research"
 
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = specialist
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 dionysian_shaman = {
@@ -608,9 +565,9 @@ dionysian_shaman = {
 		logistic_growth_mult = 0.025
 	}
 
+
 	weight = {
 		weight = @specialist_job_weight
-		mult = value:job_weights_modifier|JOB|biologist|RESOURCE|society_research|
 		modifier = {
 			factor = 0.2
 			has_citizenship_rights = no
@@ -629,20 +586,13 @@ dionysian_shaman = {
 			is_enslaved = yes
 			has_slavery_type = { type = slavery_indentured }
 		}
-
+		modifier = {
+			factor = 5
+			has_trait = trait_cyborg_creed_of_research
+		}
 	}
 
 	inline_script = "jobs/automodding_priority_research"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				CATEGORY = specialist
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 }
 
 
@@ -688,7 +638,6 @@ dionysian_follower_archon_destiny = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -698,9 +647,7 @@ dionysian_follower_archon_destiny = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -710,16 +657,6 @@ dionysian_follower_archon_destiny = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -764,10 +701,8 @@ dionysian_follower_archon_time = {
 		planet_stability_add = 10
 	}
 
-
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -777,9 +712,7 @@ dionysian_follower_archon_time = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -789,16 +722,6 @@ dionysian_follower_archon_time = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -840,9 +763,9 @@ dionysian_follower_archon_sercets = {
 		intel_encryption_add = 1
 	}
 
+
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -852,9 +775,7 @@ dionysian_follower_archon_sercets = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -864,16 +785,6 @@ dionysian_follower_archon_sercets = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -912,9 +823,9 @@ dionysian_follower_archon_stone = {
 		}
 	}
 
+
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -924,9 +835,7 @@ dionysian_follower_archon_stone = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -936,16 +845,6 @@ dionysian_follower_archon_stone = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -987,7 +886,6 @@ dionysian_follower_archon_fire = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -997,9 +895,7 @@ dionysian_follower_archon_fire = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1009,16 +905,6 @@ dionysian_follower_archon_fire = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1059,7 +945,6 @@ dionysian_follower_archon_wind = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1069,9 +954,7 @@ dionysian_follower_archon_wind = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1081,16 +964,6 @@ dionysian_follower_archon_wind = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1140,7 +1013,6 @@ dionysian_follower_archon_entropy = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1150,9 +1022,7 @@ dionysian_follower_archon_entropy = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1162,16 +1032,6 @@ dionysian_follower_archon_entropy = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1218,7 +1078,6 @@ dionysian_follower_archon_dream = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1228,9 +1087,7 @@ dionysian_follower_archon_dream = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1240,16 +1097,6 @@ dionysian_follower_archon_dream = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1301,7 +1148,6 @@ dionysian_follower_archon_war = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1311,9 +1157,7 @@ dionysian_follower_archon_war = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1323,16 +1167,6 @@ dionysian_follower_archon_war = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1380,7 +1214,6 @@ dionysian_follower_archon_justice = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1390,9 +1223,7 @@ dionysian_follower_archon_justice = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1402,16 +1233,6 @@ dionysian_follower_archon_justice = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1466,7 +1287,6 @@ dionysian_follower_archon_rebirth = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1476,9 +1296,7 @@ dionysian_follower_archon_rebirth = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1488,16 +1306,6 @@ dionysian_follower_archon_rebirth = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1545,7 +1353,6 @@ dionysian_follower_archon_song = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1555,9 +1362,7 @@ dionysian_follower_archon_song = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1567,16 +1372,6 @@ dionysian_follower_archon_song = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1624,7 +1419,6 @@ dionysian_follower_archon_virus = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1634,9 +1428,7 @@ dionysian_follower_archon_virus = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1646,18 +1438,6 @@ dionysian_follower_archon_virus = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
-
 }
 
 dionysian_follower_archon_shadows = {
@@ -1707,7 +1487,6 @@ dionysian_follower_archon_shadows = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1717,9 +1496,7 @@ dionysian_follower_archon_shadows = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1730,17 +1507,10 @@ dionysian_follower_archon_shadows = {
 
 	inline_script = "jobs/automodding_priority_charisma"
 
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
-
 }
+
+
+
 
 dionysian_follower_archon_slavery = {
 	category = ruler
@@ -1780,12 +1550,11 @@ dionysian_follower_archon_slavery = {
 		potential = {
 			always = yes
 		}
-		pop_cat_slave_bonus_workforce_mult = 0.20
+		pop_slave_bonus_workforce_mult = 0.20
 	}
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1795,9 +1564,7 @@ dionysian_follower_archon_slavery = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1807,16 +1574,6 @@ dionysian_follower_archon_slavery = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1858,7 +1615,6 @@ dionysian_follower_archon_wisdom = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1868,9 +1624,7 @@ dionysian_follower_archon_wisdom = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1880,16 +1634,6 @@ dionysian_follower_archon_wisdom = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -1936,7 +1680,6 @@ dionysian_follower_archon_frost = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -1946,9 +1689,7 @@ dionysian_follower_archon_frost = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -1958,16 +1699,6 @@ dionysian_follower_archon_frost = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2016,7 +1747,6 @@ dionysian_follower_archon_death = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2026,9 +1756,7 @@ dionysian_follower_archon_death = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2038,16 +1766,6 @@ dionysian_follower_archon_death = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2094,7 +1812,6 @@ dionysian_follower_archon_light = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2104,9 +1821,7 @@ dionysian_follower_archon_light = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2116,16 +1831,6 @@ dionysian_follower_archon_light = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2172,7 +1877,6 @@ dionysian_follower_archon_thunder = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2182,9 +1886,7 @@ dionysian_follower_archon_thunder = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2194,16 +1896,6 @@ dionysian_follower_archon_thunder = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2242,7 +1934,6 @@ dionysian_follower_archon_forge = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2252,9 +1943,7 @@ dionysian_follower_archon_forge = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2265,19 +1954,9 @@ dionysian_follower_archon_forge = {
 
 	inline_script = "jobs/automodding_priority_charisma"
 
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
-
 }
 
-dionysian_follower_archon_temptation = {
+dionysian_follower_archon_illusion = {
 	category = ruler
 
 	tags = { research amenities }
@@ -2321,7 +2000,6 @@ dionysian_follower_archon_temptation = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2331,9 +2009,7 @@ dionysian_follower_archon_temptation = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2343,16 +2019,6 @@ dionysian_follower_archon_temptation = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2400,7 +2066,6 @@ dionysian_follower_archon_order = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2410,9 +2075,7 @@ dionysian_follower_archon_order = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2422,16 +2085,6 @@ dionysian_follower_archon_order = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2479,7 +2132,6 @@ dionysian_follower_archon_hatred = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2489,9 +2141,7 @@ dionysian_follower_archon_hatred = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2501,16 +2151,6 @@ dionysian_follower_archon_hatred = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2549,9 +2189,9 @@ dionysian_follower_archon_insight = {
 		}
 	}
 
+
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2561,9 +2201,7 @@ dionysian_follower_archon_insight = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2573,16 +2211,6 @@ dionysian_follower_archon_insight = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2626,11 +2254,10 @@ dionysian_follower_archon_nature = {
 		}
 		planet_clear_blocker_time_mult = -0.5
 		terraform_speed_mult = 1
-	}555555555555555555555555555555555】】】1
+	}
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2640,9 +2267,7 @@ dionysian_follower_archon_nature = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2652,16 +2277,6 @@ dionysian_follower_archon_nature = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2708,7 +2323,6 @@ dionysian_follower_archon_foison = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2718,9 +2332,7 @@ dionysian_follower_archon_foison = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2730,16 +2342,6 @@ dionysian_follower_archon_foison = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2780,7 +2382,6 @@ dionysian_follower_archon_wealth = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2790,9 +2391,7 @@ dionysian_follower_archon_wealth = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2802,16 +2401,6 @@ dionysian_follower_archon_wealth = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2852,7 +2441,6 @@ dionysian_follower_archon_creation = {
 	
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2862,9 +2450,7 @@ dionysian_follower_archon_creation = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2874,16 +2460,6 @@ dionysian_follower_archon_creation = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 
@@ -2924,7 +2500,6 @@ dionysian_follower_archon_rifts = {
 
 	weight = {
 		weight = @ruler_job_weight
-		mult = value:job_weights_modifier|JOB|politician|RESOURCE|unity|
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
 		modifier = {
 			factor = 0.1
@@ -2934,9 +2509,7 @@ dionysian_follower_archon_rifts = {
 		# crisis purge
 		modifier = {
 			factor = 0.01
-			exists = planet
-			exists = planet.controller
-			planet.controller = {
+			colony.controller? = {
 				OR = {
 					is_country_type = swarm
 					is_country_type = ai_empire
@@ -2946,16 +2519,6 @@ dionysian_follower_archon_rifts = {
 	}
 
 	inline_script = "jobs/automodding_priority_charisma"
-
-	promotion = {
-		time = @standard_promotion_time
-		effect = {
-			pop_amount_change_category = {
-				category = ruler
-				AMOUNT = local_pop_amount
-			}
-		}
-	}
 
 }
 

@@ -563,9 +563,39 @@ dionysian_common_edict_destroy_planet = {
 	dionysian_edict_attack_dip_punish = yes
 
 	if = {
-		limit =  { is_planet_class = pc_infested } 
-		planet_event = { id = crisis.216 }
+		limit = {
+			exists = owner
+			owner = { is_country_type = swarm }
+		}
+		every_country = {
+			limit = { has_event_chain = "prethoryn_scourge_chain" }
+			add_event_chain_counter = {
+				event_chain = "prethoryn_scourge_chain"
+				counter = "infested_worlds"
+				amount = -1
+			}
+			add_event_chain_counter = {
+				event_chain = "prethoryn_scourge_chain"
+				counter = "infested_worlds_cleansed"
+				amount = 1
+			}
+		}
 	}
+
+	if = {
+		limit = {
+			OR = {
+				is_active_resolution = "resolution_rulesofwar_reverence_for_life"
+				is_active_resolution = "resolution_rulesofwar_independent_tribunals"
+				is_active_resolution = "resolution_rulesofwar_last_resort_doctrine"
+				is_active_resolution = "resolution_rulesofwar_demobilization_initiative"
+			}
+		}
+		event_target:dionysian_edict_caster_country = {
+			set_timed_country_flag = { flag = resolution_breached_fired_cracker days = 3600 }
+		}
+	}
+
 
 	if = {
 		limit = { is_colony = yes }
@@ -1278,19 +1308,56 @@ dionysian_nightfall_edict_destroy_star_system = {
 			}
 			every_fleet_in_system = {
 				limit = {
-					NAND = {
-						exists = owner
-						owner = {
+					NOR = {
+						# except Extradimensionals
+						AND = {
+							exists = owner
+							owner = {
+								OR = {
+									is_country_type = portal_holder
+									is_country_type = extradimensional
+									is_country_type = extradimensional_2
+									is_country_type = extradimensional_3
+								}
+							}
+						}
+						# except biggest monsters or arkships
+						any_owned_ship = {
 							OR = {
-								is_country_type = portal_holder
-								is_country_type = extradimensional
-								is_country_type = extradimensional_2
-								is_country_type = extradimensional_3
+								is_ship_size = behemoth_04
+								is_ship_size = voidspawn_boss
 							}
 						}
 					}
 				}
-				destroy_fleet = this
+				if = {
+					limit = {
+						exists = event_target:crisis_country #i.e. not final destruction of all matter
+						is_mobile = yes
+					}
+					set_mia = mia_return_home
+				}
+				else_if = { # To avoid Nomads game overing.
+					limit = {
+						is_arkship_fleet = yes
+					}
+					every_owned_ship = {
+						colony? = {
+							add_planet_devastation = 90
+							every_owned_pop_group = {
+								kill_pop_group = {
+									pop_group = this
+									percentage = 0.5
+								}
+							}
+						}
+						reduce_hp_percent = 0.9
+					}
+					set_mia = mia_return_home
+				}
+				else = {
+					destroy_fleet = this
+				}
 			}
 			every_system_megastructure = {
 				set_ruined_megastructure = yes

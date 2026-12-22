@@ -22,28 +22,36 @@ country_event = {
 
 	immediate = {
 		set_country_flag = dionysian_block_other_election
+		if = {
+			limit = {
+				exists = heir
+				heir = { has_trait = leader_trait_dionysian_prime_minister }
+			}
+			set_variable_to_random_value = { which = dionysian_old_PM_win_chance min = 1 max = 50 rounded = yes }
+			if = { 
+				limit = { has_modifier = dionysian_party_time }
+				export_modifier_duration_to_variable = { modifier = dionysian_party_time  variable = dionysian_remain_PM_time }
+				divide_variable = { which = dionysian_remain_PM_time value = 360 }
+				floor_variable = dionysian_remain_PM_time
+				change_variable  = { which = dionysian_old_PM_win_chance value = dionysian_remain_PM_time }
+			}
 
-		set_variable_to_random_value = { which = dionysian_old_PM_win_chance min = 1 max = 50 rounded = yes }
+			divide_variable = { which = dionysian_old_PM_win_chance value = dionysian_PM_term }
+			ceiling_variable = dionysian_old_PM_win_chance
 
-		if = { 
-			limit = { has_modifier = dionysian_party_time }
-			export_modifier_duration_to_variable = { modifier = dionysian_party_time  variable = dionysian_remain_PM_time }
-			divide_variable = { which = dionysian_remain_PM_time value = 360 }
-			floor_variable = dionysian_remain_PM_time
-			change_variable  = { which = dionysian_old_PM_win_chance value = dionysian_remain_PM_time }
+			set_variable = { which = dionysian_old_PM_lose_chance value = 100 }
+			subtract_variable = { which = dionysian_old_PM_lose_chance value = dionysian_old_PM_win_chance }
+			set_variable_to_random_value = { which = dionysian_election_result min = 0 max = 100 rounded = yes }
 		}
-
-		divide_variable = { which = dionysian_old_PM_win_chance value = dionysian_PM_term }
-		ceiling_variable = dionysian_old_PM_win_chance
-
-		set_variable = { which = dionysian_old_PM_lose_chance value = 100 }
-		subtract_variable = { which = dionysian_old_PM_lose_chance value = dionysian_old_PM_win_chance }
-		set_variable_to_random_value = { which = dionysian_election_result min = 0 max = 100 rounded = yes }
+		else = {
+			set_variable = { which = dionysian_old_PM_win_chance value = 0 }
+			set_variable = { which = dionysian_old_PM_lose_chance value = 100 }
+			set_variable = { which = dionysian_election_result value = 100 }
+		}
 	}
 
 	option = {
 		name = "dionysian_election.0.option1"
-		custom_tooltip = dionysian_election_resource_1
   		custom_tooltip = dionysian_PM_compete
   		hidden_effect = {
   			if = {
@@ -55,21 +63,27 @@ country_event = {
   			}
   			country_event = { id = dionysian_election.1 }
 		}
-		dionysian_give_election_chaos = yes
-		custom_tooltip = dionysian_always_PM
 		ai_chance = {
 		 	factor = 90
 		}
 	}
 	option = {
 		name = "dionysian_election.0.option2"
-		custom_tooltip = dionysian_election_resource_2
+		TRIGGER = {
+			exists = heir
+			heir = { has_trait = leader_trait_dionysian_prime_minister }
+		}
+		allow = {
+			owner = { resource_stockpile_compare = { resource = influence value >= 100 } }
+		}
+		add_resource = { 
+			influence = -100
+		}
 		hidden_effect = {
 			dionysian_check_now_PM_alive = yes
 			country_event = { id = dionysian_election.1 }
 		}
-		dionysian_give_election_punish = yes
-		custom_tooltip = dionysian_always_PM
+		custom_tooltip = dionysian_keep_PM
 		ai_chance = {
 		 	factor = 10
 		 	modifier = {

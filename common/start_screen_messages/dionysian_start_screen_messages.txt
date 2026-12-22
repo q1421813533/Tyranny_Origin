@@ -13,5 +13,17 @@ part = {
 	trigger = {
 		has_origin = dionysian_origin
 		has_country_flag = custom_start_screen
+		is_nomadic = no
+	}
+}
+
+part = {
+	location = 0
+	localization = "DIONYSIAN_START_SCREEN_SHIP"
+
+	trigger = {
+		has_origin = dionysian_origin
+		has_country_flag = custom_start_screen
+		is_nomadic = yes
 	}
 }

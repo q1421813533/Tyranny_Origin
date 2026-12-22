@@ -325,60 +325,6 @@ country_event = {
 	}
 }
 
-
-#ai cast edict
-country_event = {
-	id = dionysian_edict.8
-	hide_window = yes
-	is_triggered_only = yes
-
-	trigger = {
-		is_ai = yes
-	}
-
-	immediate = {
-		save_global_event_target_as = dionysian_edict_caster_country
-
-		if = {
-			limit = { NOT = { has_country_flag = dionysian_nightfall_edict_ready } }
-			random_country = {
-				limit = { is_at_war_with = event_target:dionysian_edict_caster_country }
-				random_list = {
-					60 = {
-						capital_scope = {
-							planet_event = { id = dionysian_edict.4 }
-						}
-					}
-					40 = {
-						random_owned_planet = {
-							limit = { is_colony = yes }
-							planet_event = { id = dionysian_edict.4 }
-						}
-					}
-				}
-			}
-		}
-		else = {
-			random_country = {
-				limit = { is_at_war_with = event_target:dionysian_edict_caster_country }
-				random_list = {
-					80 = {
-						capital_star = {
-							planet_event = { id = dionysian_edict.4 }
-						}
-					}
-					20 = {
-						random_owned_planet = {
-							limit = { is_colony = yes }
-							star = { planet_event = { id = dionysian_edict.4 } }
-						}
-					}
-				}
-			}
-		}
-	}
-}
-
 #judge edict caster is ai
 country_event = {
 	id = dionysian_edict.9
@@ -395,9 +341,7 @@ country_event = {
 			limit = { is_ai = no }
 			country_event = { id = dionysian_edict.0 }
 		}
-		else = {
-			country_event = { id = dionysian_edict.8 }
-		}
+
 	}
 }
 

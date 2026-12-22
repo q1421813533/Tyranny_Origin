@@ -88,11 +88,13 @@ country_event = {
 
 		add_research_option = tech_psionic_theory
 
-
-		capital_scope = {
-			add_modifier = {
-				modifier = dionysian_edict_remain_on_captial
-				days = -1
+		if = {
+			limit = { is_nomadic = no }
+			capital_scope = {
+				add_modifier = {
+					modifier = dionysian_edict_remain_on_captial
+					days = -1
+				}
 			}
 		}
 
@@ -110,9 +112,6 @@ country_event = {
 
 			if = { 
 				limit = { can_use_dionyian_PM = yes }
-				add_resource = { 
-					influence = 50
-				}
 				unlock_council_slots = 1
 				set_council_position_to_council = councilor_dionysian_prime_minister
 				country_event = { id = dionysian_election.0 days = 20 }
@@ -1670,9 +1669,9 @@ country_event = {
 		is_dialog_only = yes
 	}
 	option = {
-		name = dionysian_base.15.temptation
-		TRIGGER = {	event_target:dionysian_new_archon = { has_trait = leader_trait_dionysian_archon_temptation }  }
-		response_text = dionysian_base.15.temptation.response
+		name = dionysian_base.15.illusion
+		TRIGGER = {	event_target:dionysian_new_archon = { has_trait = leader_trait_dionysian_archon_illusion }  }
+		response_text = dionysian_base.15.illusion.response
 		is_dialog_only = yes
 	}
 	option = {
@@ -2134,7 +2133,7 @@ country_event = {
 }
 
 #generate beast species
-planet_event = {
+colony_event = {
 	id = dionysian_base.31
 	hide_window = yes
 	is_triggered_only = yes
@@ -2148,21 +2147,20 @@ planet_event = {
 
 	immediate = {
 		last_created_species = {
-			set_species_flag = syncretic_species@root.owner
 			if = {
 				limit = {
-					root.owner = {
+					event_target:ionysian_empire = {
 						has_ethic = ethic_xenophobe
 					}
 				}
 				set_citizenship_type = {
-					country = root.owner
+					country = event_target:ionysian_empire
 					type = citizenship_limited
 				}
 			}
 			else = {
 				set_citizenship_type = {
-					country = root.owner
+					country = event_target:ionysian_empire
 					type = citizenship_full
 				}
 			}
@@ -2171,8 +2169,7 @@ planet_event = {
 		while = {
 			count = 4
 			create_pop_group = {
-				species = last_created
-				ethos = random
+				species = last_created_species
 			}
 		}
 		add_district_and_planet_size_if_needed_effect = { district = district_mining }
